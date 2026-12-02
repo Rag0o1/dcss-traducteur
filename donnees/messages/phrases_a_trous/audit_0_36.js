@@ -94,6 +94,24 @@
     X(/^A fragment of (.+)'s soul is dislodged from its body\.$/, m => { const t = traduit(m[1]); return t ? `Un fragment de l’âme ${t.replace(/^le /, "du ").replace(/^les /, "des ").replace(/^la /, "de la ").replace(/^l’/, "de l’")} est arraché à son corps.` : null; });
     X(/^It has a (\d+)\/(\d+) chance to be destroyed on impact\.$/, m => `Il a ${m[1]} chance${m[1] === "1" ? "" : "s"} sur ${m[2]} d’être détruit à l’impact.`);
 
+    // --- Portes (taille : miniscule/large/huge ; door/gate) ---
+    const PORTE = { "miniscule buggy door": "la minuscule porte boguée", "door": "la porte", "large door": "la grande porte", "gate": "le portail", "huge gate": "l’immense portail" };
+    const porte = (a, n) => PORTE[(a || "") + n];
+    const pousse = x => x ? ", en repoussant tout ce qui gênait" : "";
+    X(/^You (reach down and )?(close|open) the (miniscule |large |huge )?(buggy door|door|gate)(, pushing everything out of the way)?\.$/, m => {
+        const d = porte(m[3], m[4]); if (!d) return null;
+        return `Vous ${m[1] ? "vous baissez et " : ""}${m[2] === "close" ? "fermez" : "ouvrez"} ${d}${pousse(m[5])}.`; });
+    X(/^You slam the (miniscule |large |huge )?(buggy door|door|gate) shut( with a bang)?(, pushing everything out of the way)?!$/, m => {
+        const d = porte(m[1], m[2]); if (!d) return null;
+        return `Vous claquez ${d}${m[3] ? " avec fracas" : ""}${pousse(m[4])} !`; });
+    X(/^As you open the (miniscule |large |huge )?(buggy door|door|gate), it creaks loudly!$/, m => {
+        const d = porte(m[1], m[2]); if (!d) return null;
+        return `Lorsque vous ouvrez ${d}, ${/^le|^l’immense/.test(d) ? "il" : "elle"} grince bruyamment !`; });
+    X(/^(Something unseen|.+?) (opens|breaks down) the (miniscule |large |huge )?(buggy door|door|gate)\.$/, m => {
+        const d = porte(m[3], m[4]); if (!d) return null;
+        const q = m[1] === "Something unseen" ? "Quelque chose d’invisible" : traduit(m[1]); if (!q) return null;
+        return `${q.charAt(0).toUpperCase() + q.slice(1)} ${m[2] === "opens" ? "ouvre" : "enfonce"} ${d}.`; });
+
     // --- Piège d'arlequin, Halloween ---
     const ARLEQUIN = { "Strange impish giggling echoes through your mind as": "D’étranges gloussements de diablotin résonnent dans votre esprit tandis que",
         "The roar of a mocking crowd runs through your mind as": "La clameur d’une foule moqueuse traverse votre esprit tandis que",

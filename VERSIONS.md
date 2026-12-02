@@ -11,6 +11,10 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.30.5 — portes
+
+- Fermer/ouvrir une porte ou un portail : « Vous fermez la porte. » (au lieu de « Vous fermez door. »), « Vous fermez le portail. », « … la grande porte », « … l’immense portail », « Vous vous baissez et fermez la porte. », « …, en repoussant tout ce qui gênait. », « Vous claquez la porte avec fracas ! », « Lorsque vous ouvrez le portail, il grince bruyamment ! », « Un orc ouvre la porte. », « Un ogre enfonce la grande porte. », « Quelque chose d’invisible ouvre le portail. »
+
 ## 0.30.4 — piège d’arlequin, Halloween
 
 - Piège d’arlequin : les quatre messages d’ambiance (« D’étranges gloussements de diablotin résonnent dans votre esprit tandis que les attaques d’un orc et de 2 gobelins se chargent de chaos ! »).
