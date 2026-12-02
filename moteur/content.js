@@ -409,16 +409,32 @@ if (DCSS_PHRASES_CMD.length) {   // phrase d'un seul tenant (sans touche coloré
     globalThis.DCSS_TRADUCTION_REGLES = (globalThis.DCSS_TRADUCTION_REGLES || []).concat([{
         regex: /^[\s\S]{20,}$/, translate: (m, t) => (t.indexOf("Ⓚ") === -1 && traduirePhraseCmd(dcssSigTouches(t))) || t }]);
 }
+// Deux formes dans la page : (1) texte et touches colorées frères dans un même élément (fenêtres d'aide) ;
+// (2) journal des messages : chaque morceau de couleur est un <span> frère, la touche est un <span> « [X] ».
+const DCSS_RE_TOUCHE = /^\[[^\]\n]{1,15}\]$/;
 function traduirePhraseATouches(noeud) {
     const parent = noeud.parentElement;
-    if (!parent || parent.childElementCount === 0 || parent.childNodes.length < 3) return false;
+    if (!parent) return false;
+    if (parent.childElementCount > 0 && parent.childNodes.length >= 2) return traduirePhraseATouchesDans(parent, false);
+    const gp = parent.parentElement;
+    if (parent.childElementCount === 0 && gp && gp.childElementCount >= 2 && gp.childElementCount <= 40
+        && [...gp.children].some(e => DCSS_RE_TOUCHE.test(e.textContent))) return traduirePhraseATouchesDans(gp, true);
+    return false;
+}
+function traduirePhraseATouchesDans(parent, modeSpans) {
     const contenu = parent.textContent;
     if (parent.__dcssTouches === contenu) return false;          // déjà examiné, rien n'a changé
     parent.__dcssTouches = contenu;
     const parts = [[]], textes = [""];
+    const ajouterTexte = t => { parts[parts.length - 1].push(t); textes[textes.length - 1] += t.nodeValue; };
     for (const enfant of parent.childNodes) {
-        if (enfant.nodeType === Node.TEXT_NODE) { parts[parts.length - 1].push(enfant); textes[textes.length - 1] += enfant.nodeValue; }
-        else if (enfant.nodeType === Node.ELEMENT_NODE) { parts.push([]); textes.push(""); }
+        if (enfant.nodeType === Node.TEXT_NODE) ajouterTexte(enfant);
+        else if (enfant.nodeType === Node.ELEMENT_NODE) {
+            if (modeSpans && !DCSS_RE_TOUCHE.test(enfant.textContent)) {
+                if (enfant.childElementCount) return false;
+                for (const t of enfant.childNodes) if (t.nodeType === Node.TEXT_NODE) ajouterTexte(t);
+            } else { parts.push([]); textes.push(""); }
+        }
     }
     if (parts.length < 2) return false;
     // Paragraphe par paragraphe (une fenêtre peut contenir plusieurs paragraphes).

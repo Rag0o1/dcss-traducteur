@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.31 — tutoriel dans le journal des messages
+
+- Moteur des phrases à touches : reconnaît aussi les phrases du journal des messages, où chaque morceau de couleur est un élément à part et la touche un élément « [X] ». Corrige le tutoriel à moitié traduit (« … To travel directly to the stairs, vous pouvez appuyer sur [X] … to move the cursor … ») : la phrase entière est maintenant traduite.
+- Tutoriel : 42 phrases ajoutées (récapitulatifs de fin de leçon « [<] remonter au niveau précédent », « [o] explorer automatiquement »…, examen des monstres en cage, carte du niveau) ; 110 phrases à touches du tutoriel reconnues sur 133 (les autres sont des titres ou des touches seules).
+
 ## 0.30.5 — portes
 
 - Fermer/ouvrir une porte ou un portail : « Vous fermez la porte. » (au lieu de « Vous fermez door. »), « Vous fermez le portail. », « … la grande porte », « … l’immense portail », « Vous vous baissez et fermez la porte. », « …, en repoussant tout ce qui gênait. », « Vous claquez la porte avec fracas ! », « Lorsque vous ouvrez le portail, il grince bruyamment ! », « Un orc ouvre la porte. », « Un ogre enfonce la grande porte. », « Quelque chose d’invisible ouvre le portail. »
