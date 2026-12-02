@@ -1266,3 +1266,129 @@ FR: Sous Windows, le pilote par défaut fourni avec Windows est extrêmement len
 
 EN: In addition to these suggestions, you can also try to see whether tweaking some options will improve performance. See docs/tiles_help.txt for details. If things are still too laggy after all of that, you could try the non-graphical console version, or wait for a future version that does not depend on OpenGL.
 FR: En plus de ces suggestions, vous pouvez aussi voir si modifier certaines\noptions améliore les performances. Voir docs/tiles_help.txt pour plus de détails. Si\ntout est encore trop saccadé après cela, vous pouvez essayer la version console\nnon graphique, ou attendre une future version qui ne dépend pas d’OpenGL.
+
+EN: Ⓚ access the command help
+FR: Ⓚ accéder à l’aide des commandes
+
+EN: Ⓚ adjust your quiver
+FR: Ⓚ régler votre carquois
+
+EN: Ⓚ autoexplore
+FR: Ⓚ exploration automatique
+
+EN: Ⓚ can be opened by walking into them
+FR: Ⓚ s’ouvrent quand on marche dedans
+
+EN: Ⓚ cast a spell
+FR: Ⓚ lancer un sort
+
+EN: Ⓚ check spell proficiency
+FR: Ⓚ voir la maîtrise des sorts
+
+EN: Ⓚ check your religious standing
+FR: Ⓚ voir votre situation religieuse
+
+EN: Ⓚ close an open door
+FR: Ⓚ fermer une porte ouverte
+
+EN: Ⓚ display an overview of the dungeon
+FR: Ⓚ afficher une vue d’ensemble du donjon
+
+EN: Ⓚ drop an item
+FR: Ⓚ déposer un objet
+
+EN: Ⓚ enter the level map, travel with Ⓚ
+FR: Ⓚ ouvrir la carte du niveau, voyager avec Ⓚ
+
+EN: Ⓚ enter the next level
+FR: Ⓚ descendre au niveau suivant
+
+EN: Ⓚ equip an item
+FR: Ⓚ équiper un objet
+
+EN: Ⓚ equip armour, weapons, and jewellery
+FR: Ⓚ équiper armures, armes et bijoux
+
+EN: Ⓚ evoke a wand
+FR: Ⓚ évoquer une baguette
+
+EN: Ⓚ examine a monster
+FR: Ⓚ examiner un monstre
+
+EN: Ⓚ explore automatically
+FR: Ⓚ explorer automatiquement
+
+EN: Ⓚ fire held weapon
+FR: Ⓚ tirer avec l’arme en main
+
+EN: Ⓚ fire quiver at pre-targeted monster
+FR: Ⓚ tirer le carquois sur le monstre déjà visé
+
+EN: Ⓚ go back to the previous level
+FR: Ⓚ remonter au niveau précédent
+
+EN: Ⓚ learn a new spell
+FR: Ⓚ apprendre un nouveau sort
+
+EN: Ⓚ order allies
+FR: Ⓚ donner des ordres aux alliés
+
+EN: Ⓚ pick up an item
+FR: Ⓚ ramasser un objet
+
+EN: Ⓚ pray at an altar to join a god
+FR: Ⓚ prier à un autel pour rejoindre un dieu
+
+EN: Ⓚ quaff a potion
+FR: Ⓚ boire une potion
+
+EN: Ⓚ read a more detailed description
+FR: Ⓚ lire une description plus détaillée
+
+EN: Ⓚ read a scroll
+FR: Ⓚ lire un parchemin
+
+EN: Ⓚ rest up to 100 turns to regain magic points and health
+FR: Ⓚ se reposer jusqu’à 100 tours pour récupérer magie et santé
+
+EN: Ⓚ search for items/features previously seen
+FR: Ⓚ chercher des objets/éléments déjà vus
+
+EN: Ⓚ search the description database
+FR: Ⓚ chercher dans la base des descriptions
+
+EN: Ⓚ take off equipment
+FR: Ⓚ retirer un équipement
+
+EN: Ⓚ target another monster
+FR: Ⓚ viser un autre monstre
+
+EN: Ⓚ unequip armour, weapons, and jewellery
+FR: Ⓚ déséquiper armures, armes et bijoux
+
+EN: Ⓚ use a divine ability
+FR: Ⓚ utiliser une capacité divine
+
+EN: Ⓚ wait and rest a single turn
+FR: Ⓚ attendre et se reposer un seul tour
+
+EN: Ⓚ wait and rest up to 100 turns
+FR: Ⓚ attendre et se reposer jusqu’à 100 tours
+
+EN: Ⓚ, Ⓚ fire quiver at closest monster
+FR: Ⓚ, Ⓚ tirer le carquois sur le monstre le plus proche
+
+EN: Ⓚ/Ⓚ travel to the nearest up/downstairs
+FR: Ⓚ/Ⓚ aller à l’escalier montant/descendant le plus proche
+
+EN: Numpad: Ⓚ vi-keys: Ⓚ
+FR: Pavé num. : Ⓚ touches vi : Ⓚ
+
+EN: Examine these monsters ( by pressing Ⓚ to enter examine mode, and then Ⓚ to cycle through nearby monsters) and compare their descriptions ( by pressing Ⓚ while selecting them in examine mode) to find out which of these cages is safer to fight through.
+FR: Examinez ces monstres (en appuyant sur Ⓚ pour passer en mode examen, puis sur Ⓚ pour passer d’un monstre proche à l’autre) et comparez leurs descriptions (en appuyant sur Ⓚ pendant que vous les sélectionnez en mode examen) pour savoir laquelle de ces cages est la plus sûre à traverser.
+
+EN: Examine these monsters (by pressing Ⓚ to enter examine mode, and then Ⓚ to cycle through nearby monsters) and compare their descriptions (by pressing Ⓚ while selecting them in examine mode) to find out which of these cages is safer to fight through.
+FR: Examinez ces monstres (en appuyant sur Ⓚ pour passer en mode examen, puis sur Ⓚ pour passer d’un monstre proche à l’autre) et comparez leurs descriptions (en appuyant sur Ⓚ pendant que vous les sélectionnez en mode examen) pour savoir laquelle de ces cages est la plus sûre à traverser.
+
+EN: What's this? To find out where you are, have a look at the Ⓚ to the right of the screen. You can enter the overmap view with Ⓚ and then move the cursor around to look around the level. You also can travel wherever your cursor is pointing by pressing Ⓚ or Ⓚ. Press Ⓚ to return to the normal game mode.
+FR: Qu’est-ce que c’est ? Pour savoir où vous êtes, regardez la Ⓚ à droite de l’écran. Vous pouvez ouvrir la vue d’ensemble de la carte avec Ⓚ, puis déplacer le curseur pour parcourir le niveau du regard. Vous pouvez aussi voyager jusqu’à l’endroit pointé par le curseur en appuyant sur Ⓚ ou Ⓚ. Appuyez sur Ⓚ pour revenir au jeu normal.
