@@ -1,0 +1,371 @@
+EN: Ancestor Identity
+FR: Identité de l’ancêtre
+
+EN: Ancestor Life: Hexer
+FR: Vie de l’ancêtre : envoûteur
+
+EN: Ancestor Life: Knight
+FR: Vie de l’ancêtre : chevalier
+
+EN: Ancestor Life: Battlemage
+FR: Vie de l’ancêtre : mage de guerre
+
+EN: Aphotic Marionette
+FR: Marionnette aphotique
+
+EN: Apocalypse
+FR: Apocalypse
+
+EN: Aura of Vigour
+FR: Aura de vigueur
+
+EN: Banish
+FR: Bannir
+
+EN: Bat Swarm
+FR: Nuée de chauves-souris
+
+EN: Bend Time
+FR: Courber le temps
+
+EN: Berserk
+FR: Berserk
+
+EN: Bestial Takedown
+FR: Mise à terre bestiale
+
+EN: Bind Soul
+FR: Lier une âme
+
+EN: Blood for Blood
+FR: Sang pour sang
+
+EN: Brand Weapon With Distortion
+FR: Marquer l’arme de distorsion
+
+EN: Brand Weapon With Holy Wrath
+FR: Marquer l’arme de sainte colère
+
+EN: Brand Weapon With Pain
+FR: Marquer l’arme de douleur
+
+EN: Breathe Poison Gas
+FR: Souffler du gaz toxique
+
+EN: Breathe Rust
+FR: Souffler de la rouille
+
+EN: Bribe Branch
+FR: Soudoyer la branche
+
+EN: Call Merchant
+FR: Appeler un marchand
+
+EN: Channel Magic
+FR: Canaliser la magie
+
+EN: Convert to Beogh
+FR: Se convertir à Beogh
+
+EN: Deal Four
+FR: Distribuer quatre
+
+EN: Depart the Abyss
+FR: Quitter l’Abyss
+
+EN: Disaster Area
+FR: Zone sinistrée
+
+EN: Dismiss Apostle #1
+FR: Renvoyer l’apôtre n°1
+
+EN: Dismiss Apostle #2
+FR: Renvoyer l’apôtre n°2
+
+EN: Dismiss Apostle #3
+FR: Renvoyer l’apôtre n°3
+
+EN: Divine Alms
+FR: Aumône divine
+
+EN: Divine Exegesis
+FR: Exégèse divine
+
+EN: Divine Shield
+FR: Bouclier divin
+
+EN: Donate Gold
+FR: Donner de l’or
+
+EN: Draw Destruction
+FR: Tirer Destruction
+
+EN: Draw Escape
+FR: Tirer Évasion
+
+EN: Draw Out Power
+FR: Puiser la puissance
+
+EN: Draw Stack
+FR: Tirer une pile
+
+EN: Draw Summoning
+FR: Tirer Convocation
+
+EN: Duel
+FR: Duel
+
+EN: End Transformation
+FR: Mettre fin à la transformation
+
+EN: Enkindle
+FR: Embraser
+
+EN: Enter the Abyss
+FR: Entrer dans l’Abyss
+
+EN: Evoke Blink
+FR: Évoquer Blink
+
+EN: Evoke Damnation
+FR: Évoquer la damnation
+
+EN: Evoke Invisibility
+FR: Évoquer l’invisibilité
+
+EN: Evoke the Staff of Olgreb
+FR: Évoquer le bâton d’Olgreb
+
+EN: Fathomless Shackles
+FR: Entraves insondables
+
+EN: Fiery Armour
+FR: Armure ardente
+
+EN: Finesse
+FR: Finesse
+
+EN: Forget Spell
+FR: Oublier un sort
+
+EN: Foxfire Swarm
+FR: Nuée de feux follets
+
+EN: Globe of Annihilation
+FR: Globe d’annihilation
+
+EN: Grand Finale
+FR: Grand final
+
+EN: Grow Ballistomycete
+FR: Faire pousser un ballistomycète
+
+EN: Grow Oklob
+FR: Faire pousser un oklob
+
+EN: Heal Self
+FR: Se soigner
+
+EN: Heal Wounds
+FR: Soigner les blessures
+
+EN: Heavenly Storm
+FR: Tempête céleste
+
+EN: Heroism
+FR: Héroïsme
+
+EN: Hop
+FR: Bondir
+
+EN: Idealise
+FR: Idéaliser
+
+EN: Imbue Servitor
+FR: Imprégner le serviteur
+
+EN: Imprint Weapon
+FR: Empreinte d’arme
+
+EN: Imprison
+FR: Emprisonner
+
+EN: Infernal Legion
+FR: Légion infernale
+
+EN: Invent Gizmo
+FR: Inventer un gadget
+
+EN: Jump
+FR: Sauter
+
+EN: Light the Black Torch
+FR: Allumer la torche noire
+
+EN: Line Pass
+FR: Passe en ligne
+
+EN: Oozemancy
+FR: Vasemancie
+
+EN: Overgrow
+FR: Envahir de végétation
+
+EN: Pacify
+FR: Pacifier
+
+EN: Power Leap
+FR: Saut puissant
+
+EN: Primordial Nightfall
+FR: Nuit primordiale
+
+EN: Purification
+FR: Purification
+
+EN: Recall Ancestor
+FR: Rappeler l’ancêtre
+
+EN: Recall Apostles
+FR: Rappeler les apôtres
+
+EN: Recall Undead Harvest
+FR: Rappeler la moisson morte-vivante
+
+EN: Receive Armour
+FR: Recevoir une armure
+
+EN: Receive Forbidden Knowledge
+FR: Recevoir le savoir interdit
+
+EN: Receive Weapon
+FR: Recevoir une arme
+
+EN: Recruit Apostle
+FR: Recruter un apôtre
+
+EN: Reject Sacrifices
+FR: Refuser les sacrifices
+
+EN: Repeat Exegesis
+FR: Répéter l’exégèse
+
+EN: Rising Flame
+FR: Flamme ascendante
+
+EN: Ritual of Binding
+FR: Rituel de liaison
+
+EN: Sacrifice Arcana
+FR: Sacrifier les arcanes
+
+EN: Sacrifice Artifice
+FR: Sacrifier l’artifice
+
+EN: Sacrifice Courage
+FR: Sacrifier le courage
+
+EN: Sacrifice Drink
+FR: Sacrifier la boisson
+
+EN: Sacrifice Durability
+FR: Sacrifier la robustesse
+
+EN: Sacrifice Essence
+FR: Sacrifier l’essence
+
+EN: Sacrifice Experience
+FR: Sacrifier l’expérience
+
+EN: Sacrifice Forms
+FR: Sacrifier les formes
+
+EN: Sacrifice Health
+FR: Sacrifier la santé
+
+EN: Sacrifice Love
+FR: Sacrifier l’amour
+
+EN: Sacrifice Nimbleness
+FR: Sacrifier l’agilité
+
+EN: Sacrifice Purity
+FR: Sacrifier la pureté
+
+EN: Sacrifice Resistance
+FR: Sacrifier la résistance
+
+EN: Sacrifice Skill
+FR: Sacrifier la compétence
+
+EN: Sacrifice Stealth
+FR: Sacrifier la discrétion
+
+EN: Sacrifice Words
+FR: Sacrifier les mots
+
+EN: Sacrifice a Hand
+FR: Sacrifier une main
+
+EN: Sacrifice an Eye
+FR: Sacrifier un œil
+
+EN: Sanctuary
+FR: Sanctuaire
+
+EN: Serpent's Lash
+FR: Fouet du serpent
+
+EN: Shadowslip
+FR: Glissement d’ombre
+
+EN: Shaft Self
+FR: Creuser un puits
+
+EN: Shatter the Chains
+FR: Briser les chaînes
+
+EN: Slimify
+FR: Gélifier
+
+EN: Slouch
+FR: Avachissement
+
+EN: Stack Five
+FR: Empiler cinq
+
+EN: Step From Time
+FR: Sortir du temps
+
+EN: Stomp
+FR: Piétinement
+
+EN: Summon Divine Warrior
+FR: Convoquer un guerrier divin
+
+EN: Temporal Distortion
+FR: Distorsion temporelle
+
+EN: Transference
+FR: Transfert
+
+EN: Triple Draw
+FR: Triple tirage
+
+EN: Unearth Wretches
+FR: Déterrer des misérables
+
+EN: Vessel of Slaughter
+FR: Réceptacle du massacre
+
+EN: Vitalisation
+FR: Vitalisation
+
+EN: Wall of Briars
+FR: Mur de ronces
+
+EN: Watery Grave
+FR: Tombe aqueuse
+
+EN: Word of Chaos
+FR: Mot du chaos
