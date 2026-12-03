@@ -282,7 +282,7 @@
         "to set 14.0 as a target for Shapeshifting.": "pour fixer 14.0 comme objectif pour Métamorphose.",
         "Gear: 13/52 gear slots (Left/Right/Tab to switch category)": "Équip. : 13/52 empl. (Gauche/Droite/Tab : catégorie)",
         "Enter": "Entrée", "Missiles (go to first with": "Projectiles (1er avec", "Talismans (go to first with": "Talismans (1er avec",
-        "Jewellery (go to first with": "Bijoux (aller au premier avec", "Magical Staves (go to first with": "Bâtons (1er avec", "Scrolls (select first with": "Parchemins (1er avec",
+        "Jewellery (go to first with": "Bijoux (1er avec", "Magical Staves (go to first with": "Bâtons (1er avec", "Scrolls (select first with": "Parchemins (1er avec",
         "] buy shopping list [": "] acheter liste [", "] choose item": "] choisir objet", "] exit [": "] sortie [", "] mark item for purchase [": "] marquer pour achat [",
         "] put item on shopping list": "] à la liste d’achats", "] skill descriptions": "] descr. compétences", "] sort (type) [": "] tri (type) [", "] to target/travel)": "] pour viser/voyager)",
         "|examine items [": "|voir objets [", "|examine|delete items [": "|voir|suppr. objets [",

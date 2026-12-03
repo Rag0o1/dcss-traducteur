@@ -11,6 +11,10 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.34.2 — en-têtes de catégories des menus d'objets
+
+- « Bijoux (go to first with "=) » et les autres en-têtes de catégories gardent exactement la longueur de la ligne anglaise (« 1er avec », « tout avec ») : ils n'élargissent plus les menus d'inventaire et d'équipement (relevé en partie : menu « retirer » 640 → 644 px). « Bâtons magiques » et « Armes à distance » étaient à moitié traduits dans ces en-têtes.
+
 ## 0.34.1 — capacités : corrections
 
 - « Recall Undead Harvest » : « Rappeler la moisson des morts » (le nom tient dans la colonne).

@@ -79,9 +79,15 @@
     const CAT = { "Hand Weapons": "Armes de mêlée", "Missiles": "Projectiles", "Armour": "Armure", "Magical Staves": "Bâtons magiques", "Jewellery": "Bijoux",
         "Talismans": "Talismans", "Wands": "Baguettes", "Scrolls": "Parchemins", "Potions": "Potions", "Books": "Livres", "Miscellaneous": "Divers",
         "Ranged Weapons": "Armes à distance", "Armure": "Armure", "Orbs": "Orbes", "Gems": "Gemmes", "Runes": "Runes", "Food": "Nourriture" };
-    X(/^(Hand Weapons|Missiles|Armour|Armure|Magical Staves|Jewellery|Talismans|Wands|Scrolls|Potions|Books|Miscellaneous|Ranged Weapons|Orbs|Gems|Runes)(\s*)\((go to first|select all) with (.+)\)$/, m => {
-        const c = CAT[m[1]]; const pad = " ".repeat(Math.max(1, m[1].length + m[2].length - c.length));
-        return `${c}${pad}(${m[3] === "go to first" ? "aller au 1er avec" : "tout choisir avec"} ${m[4]})`; });
+    // Libellés déjà retouchés par les fragments avant cette règle → [libellé de même longueur que l'anglais d'origine, traduction].
+    const CAT_MIXTE = { "Magical Bâtons": ["Magical Staves", "Bâtons magiques"], "Armes à dist.": ["Armes à dist.", "Armes à distance"], "Armes de mêlée": ["Hand Weapons", "Armes de mêlée"] };
+    X(/^(Hand Weapons|Missiles|Armour|Armure|Magical Staves|Magical Bâtons|Jewellery|Talismans|Wands|Scrolls|Potions|Books|Miscellaneous|Ranged Weapons|Armes à dist\.|Armes de mêlée|Orbs|Gems|Runes)(\s*)\((go to first|select all) with (.+)\)$/, m => {
+        // Même longueur totale que l'anglais : la ligne ne doit pas élargir le menu.
+        const mixte = CAT_MIXTE[m[1]], c = mixte ? mixte[1] : CAT[m[1]];
+        const longueurEn = m[0].length - (mixte ? m[1].length - mixte[0].length : 0);
+        const suite = `(${m[3] === "go to first" ? "1er avec" : "tout avec"} ${m[4]})`;
+        const pad = " ".repeat(Math.max(1, longueurEn - c.length - suite.length));
+        return c + pad + suite; });
     X(/^(Drop|Pick up|Wear|Put on|Remove|Take off) what\? \(Left\/Right\/Tab to switch category\) (\d+)\/(\d+) gear slots \(_ (?:for|pour) (?:help|aide)\)( \d+ items?)?$/, m => {
         const V = { "Drop": "Déposer", "Pick up": "Ramasser", "Wear": "Porter", "Put on": "Mettre", "Remove": "Retirer", "Take off": "Enlever" };
         return `${V[m[1]]} quoi ? (Gauche/Droite/Tab : catégorie) ${m[2]}/${m[3]} emplacements (_ : aide)${m[4] ? " " + m[4].trim().replace(/items?/, n => n === "items" ? "objets" : "objet") : ""}`; });

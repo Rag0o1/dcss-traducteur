@@ -539,7 +539,7 @@ EN: Talismans (go to first with
 FR: Talismans (1er avec
 
 EN: Jewellery (go to first with
-FR: Bijoux (aller au premier avec
+FR: Bijoux (1er avec
 
 EN: Magical Staves (go to first with
 FR: Bâtons (1er avec
