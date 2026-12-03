@@ -43,6 +43,11 @@
     X(/^(.+)!!!$/, m => { const t = traduit(m[1] + "!!"); return t ? t + "!" : null; });
 
     // --- Menus d'objets ---
+    // Bas du menu « utiliser » : « [!] read|quaff|evoke », un mode en surbrillance (morceaux séparés).
+    const MODES = { "equip": "équiper", "wield": "brandir", "wear": "porter", "put on": "mettre", "quaff": "boire", "read": "lire", "evoke": "évoquer",
+        "take off": "ôter", "remove": "retirer", "unequip": "retirer", "select": "choisir" };
+    const MODE = Object.keys(MODES).join("|");
+    X(new RegExp("^(\\] |\\|)?((?:" + MODE + ")(?:\\|(?:" + MODE + "))*)(\\|)?(\\s*\\[?)$"), m => (m[1] || "") + m[2].split("|").map(w => MODES[w]).join("|") + (m[3] || "") + m[4]);
     const CAT = { "Hand Weapons": "Armes de mêlée", "Missiles": "Projectiles", "Armour": "Armure", "Magical Staves": "Bâtons magiques", "Jewellery": "Bijoux",
         "Talismans": "Talismans", "Wands": "Baguettes", "Scrolls": "Parchemins", "Potions": "Potions", "Books": "Livres", "Miscellaneous": "Divers",
         "Ranged Weapons": "Armes à distance", "Armure": "Armure", "Orbs": "Orbes", "Gems": "Gemmes", "Runes": "Runes", "Food": "Nourriture" };

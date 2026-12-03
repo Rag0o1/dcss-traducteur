@@ -536,7 +536,42 @@ function traduireNoeudTexte(noeud) {
     if (typeof traduit !== "string" || traduit === original) return;
     if (traduit.length > DCSS_MAX_TEXTE_TRADUIT) return;
 
+    const longueurEn = noeud.__dcssFr === original && noeud.__dcssLongEn != null ? noeud.__dcssLongEn : original.length;
     noeud.nodeValue = traduit;
+    noeud.__dcssFr = traduit;
+    noeud.__dcssLongEn = longueurEn;
+    if (traduit.length > longueurEn) compenserLargeurMenu(noeud);
+}
+
+// Haut et bas des menus : le jeu complète ces lignes avec des espaces jusqu'à une largeur fixe (80 colonnes) et la
+// fenêtre prend la largeur de la ligne la plus longue. Une traduction plus longue que l'anglais l'élargirait :
+// on retire autant d'espaces dans les grands blancs de la même ligne.
+function compenserLargeurMenu(noeud) {
+    const zone = noeud.parentElement && noeud.parentElement.closest(".menu_more, .menu_title");
+    if (!zone) return;
+    const textes = [];
+    const parcours = document.createTreeWalker(zone, NodeFilter.SHOW_TEXT);
+    for (let t = parcours.nextNode(); t; t = parcours.nextNode()) textes.push(t);
+    // Ligne par ligne (un saut de ligne dans un nœud termine la ligne).
+    let ligne = [], surplus = 0;
+    const regler = () => {
+        for (let i = ligne.length - 1; i >= 0 && surplus > 0; i--) {
+            const t = ligne[i];
+            const v = t.nodeValue.replace(/ {3,}/g, b => { const r = Math.min(surplus, b.length - 2); surplus -= r; return b.slice(r); });
+            if (v !== t.nodeValue) {
+                const enAvant = t.__dcssLongEn != null ? t.__dcssLongEn : t.nodeValue.length;
+                t.nodeValue = v; t.__dcssFr = v; t.__dcssLongEn = enAvant;
+            }
+        }
+        ligne = []; surplus = 0;
+    };
+    for (const t of textes) {
+        const morceaux = t.nodeValue.split("\n");
+        if (morceaux.length > 1) regler();
+        ligne.push(t);
+        if (t.__dcssLongEn != null) surplus += t.nodeValue.length - t.__dcssLongEn;
+    }
+    if (surplus > 0) regler();
 }
 
 const DCSS_SELECTEURS = [".menu.menu_", ".describe-generic", ".game_message", "#prompt", ".prompt", "#ui-stack"];

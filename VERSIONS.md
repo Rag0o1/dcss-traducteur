@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.33 — largeur des menus d'objets
+
+- Haut et bas des menus : le jeu complète ces lignes à une largeur fixe et la fenêtre prend la largeur de la plus longue. Quand une traduction est plus longue que l'anglais (mot en surbrillance comme « évoquer »), autant d'espaces sont retirés dans les grands blancs de la même ligne : la fenêtre garde sa taille d'origine (relevé en partie 0.35 : menu « utiliser » élargi).
+- Bas du menu « utiliser » : modes « [!] read|quaff|evoke » traduits quel que soit le mode en surbrillance (« lire|boire|évoquer ») ; wield = brandir.
+
 ## 0.32 — statistiques des sorts
 
 - Fiche d'un sort : le bloc de statistiques est traduit (Niveau, École, Échec, Puissance, Dégâts, Précision, Portée, Bruit, Défenses, Résistance, Recharge…), avec les libellés réalignés sur les deux-points. Les précisions de la trunk 0.36 (« AC (explosion only) », « rC (50% for explosion, 100% otherwise) »…) sont traduites ; acronymes et noms d'écoles inchangés.
