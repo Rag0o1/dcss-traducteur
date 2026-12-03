@@ -81,7 +81,7 @@ globalThis.DCSS_TRADUCTIONS.noms_capacites = {
 "Purification": "Purification",
 "Recall Ancestor": "Rappeler l’ancêtre",
 "Recall Apostles": "Rappeler les apôtres",
-"Recall Undead Harvest": "Rappeler la moisson morte-vivante",
+"Recall Undead Harvest": "Rappeler la moisson des morts",
 "Receive Armour": "Recevoir une armure",
 "Receive Forbidden Knowledge": "Recevoir le savoir interdit",
 "Receive Weapon": "Recevoir une arme",

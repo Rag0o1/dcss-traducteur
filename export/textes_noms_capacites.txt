@@ -230,7 +230,7 @@ EN: Recall Apostles
 FR: Rappeler les apôtres
 
 EN: Recall Undead Harvest
-FR: Rappeler la moisson morte-vivante
+FR: Rappeler la moisson des morts
 
 EN: Receive Armour
 FR: Recevoir une armure

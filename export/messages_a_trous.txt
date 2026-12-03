@@ -10226,7 +10226,7 @@ EN: You feel less wooden.
 FR: Vous vous sentez moins ligneux.
 
 EN: You feel the effects of Trog's Hand fading.
-FR: Vous sentez les effets de la Main de Trog s’estomper.
+FR: Vous sentez les effets de Trog's Hand s’estomper.
 
 EN: You feel the power of Trog in you as your rage grows.
 FR: Vous sentez la puissance de Trog en vous tandis que votre rage grandit.
@@ -10260,9 +10260,6 @@ FR: {S1} déploie brièvement ses pédoncules oculaires.
 
 EN: {A} magically shoots a bolt.
 FR: {S1} tire magiquement un carreau.
-
-EN: Trog's Hand
-FR: Main de Trog
 
 EN: {A} avoids the killing blow by scattering into a rainbow of bats!
 FR: {S1} évite le coup mortel en se dispersant en un arc-en-ciel de chauves-souris !

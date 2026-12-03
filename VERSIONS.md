@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.34.1 — capacités : corrections
+
+- « Recall Undead Harvest » : « Rappeler la moisson des morts » (le nom tient dans la colonne).
+- « Trog's Hand » reste en anglais (c'est aussi un nom de sort), y compris dans les phrases qui le citent.
+
 ## 0.34 — menu des capacités
 
 - Menu des capacités (a) : en-tête (« Capacité - faire quoi ? », « Coût », « Échec ») et colonne des coûts (Instantané, Délai, Piété, Souffle, Épuisement, MP permanents…) traduits, colonnes conservées.

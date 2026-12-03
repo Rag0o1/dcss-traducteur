@@ -66,7 +66,7 @@
         "You block the splash of poison... and reflect it back!": "Vous bloquez l’éclaboussure de poison... et la renvoyez !",
         "You briefly stop to wash your hands.": "Vous vous arrêtez brièvement pour vous laver les mains.",
         "You feel less wooden.": "Vous vous sentez moins ligneux.",
-        "You feel the effects of Trog's Hand fading.": "Vous sentez les effets de la Main de Trog s’estomper.",
+        "You feel the effects of Trog's Hand fading.": "Vous sentez les effets de Trog's Hand s’estomper.",
         "You feel the power of Trog in you as your rage grows.": "Vous sentez la puissance de Trog en vous tandis que votre rage grandit.",
         "You start to feel less resistant.": "Vous commencez à vous sentir moins résistant.", "You turn into a banyan tree.": "Vous vous transformez en banian.",
         "Your hands burn!": "Vos mains brûlent !", "Your resistance to elements expires.": "Votre résistance aux éléments expire.",
@@ -110,7 +110,6 @@
             bone: "d’os", barnacled: "incrustée de bernacles", gossamer: "arachnéenne", demonic: "démoniaque", dark: "sombre", glowing: "luisante", fiery: "ardente", magical: "magique", abyssal: "abyssale" };
         return `${m[1] === "the" ? "la" : "une"} rune ${A[m[2]]} de Zot`; } });
 
-    T["Trog's Hand"] = "Main de Trog";
     const BRANDS = { steadfast: "inébranlable" };
     R.push({ regex: /^((?:[a-zA-Z] - )?)(an?|the) (?:([+-]\d+) )?pair of mountain boots(?: \{(.+)\})?$/, translate: m => {
         const br = m[4] ? " {" + m[4].split(", ").map(x => BRANDS[x] || x).join(", ") + "}" : "";

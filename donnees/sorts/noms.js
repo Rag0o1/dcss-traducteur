@@ -165,7 +165,6 @@ globalThis.DCSS_TRADUCTIONS.sorts = {
 "Awaken Forest": "Éveil de la forêt",
 "Druid's Call": "Appel du druide",
 "Brothers in Arms": "Frères d’armes",
-"Trog's Hand": "Main de Trog",
 "Summon Mortal Champion": "Convocation de champion mortel",
 "Vanquished Vanguard": "Avant-garde vaincue",
 "Summon Holies": "Convocation de saints",

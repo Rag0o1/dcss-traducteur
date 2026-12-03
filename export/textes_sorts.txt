@@ -481,9 +481,6 @@ FR: Appel du druide
 EN: Brothers in Arms
 FR: Frères d’armes
 
-EN: Trog's Hand
-FR: Main de Trog
-
 EN: Summon Mortal Champion
 FR: Convocation de champion mortel
 
