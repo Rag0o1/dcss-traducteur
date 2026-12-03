@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.32 — statistiques des sorts
+
+- Fiche d'un sort : le bloc de statistiques est traduit (Niveau, École, Échec, Puissance, Dégâts, Précision, Portée, Bruit, Défenses, Résistance, Recharge…), avec les libellés réalignés sur les deux-points. Les précisions de la trunk 0.36 (« AC (explosion only) », « rC (50% for explosion, 100% otherwise) »…) sont traduites ; acronymes et noms d'écoles inchangés.
+- Trunk 0.36 : « Now is no time to get drunk. », « Xom even heals you! (How generous.) ».
+
 ## 0.31 — tutoriel dans le journal des messages
 
 - Moteur des phrases à touches : reconnaît aussi les phrases du journal des messages, où chaque morceau de couleur est un élément à part et la touche un élément « [X] ». Corrige le tutoriel à moitié traduit (« … To travel directly to the stairs, vous pouvez appuyer sur [X] … to move the cursor … ») : la phrase entière est maintenant traduite.

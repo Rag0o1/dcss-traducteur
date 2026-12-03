@@ -58,6 +58,53 @@ function realignerColonnes(original, traduit) {
     return sortie;
 }
 
+// Fiche d'un sort : bloc de statistiques aligné sur les deux-points (« Power: », « Defences: »...).
+// Chaque ligne est traduite à part et réalignée sur une largeur commune (largeur anglaise + 1, au moins 10).
+const DCSS_STATS_SORT = { "Power": "Puissance", "Damage": "Dégâts", "Accuracy": "Précision", "Range": "Portée", "Noise": "Bruit",
+    "Defences": "Défenses", "Resists": "Résistance", "Cooldown": "Recharge", "Max HP loss": "Perte HP max", "Charge time": "Durée charge",
+    "Bonus AC": "Bonus AC", "Self drain": "Auto-drain" };
+const DCSS_VALEURS_SORT = [
+    [/\bNone \(50% rC for icy explosions\)/g, "Aucune (50 % rC pour les explosions de glace)"],
+    [/\(50% for electric explosions, 100% otherwise\)/g, "(50 % pour les explosions électriques, 100 % sinon)"],
+    [/\(50% for explosion, 100% otherwise\)/g, "(50 % pour l’explosion, 100 % sinon)"],
+    [/\(x3 for rubble, x1 otherwise\)/g, "(x3 pour les gravats, x1 sinon)"],
+    [/\(x1 for icy explosions\)/g, "(x1 pour les explosions de glace)"],
+    [/\(explosion only\)/g, "(explosion seulement)"], [/\(main blast only\)/g, "(souffle principal seulement)"],
+    [/\(initial damage only\)/g, "(dégâts initiaux seulement)"], [/\(one beam each\)/g, "(un rayon chacun)"],
+    [/\((\d+)% per level\)/g, "($1 % par niveau)"], [/\(max power: /g, "(puissance max : "],
+    [/\bVaries\b/g, "Variable"], [/\bNone\b/g, "Aucune"], [/\bnone\b/g, "aucune"], [/\bWill\b/g, "Volonté"],
+    [/\bflying\b/g, "vol"], [/\bgelatinous\b/g, "gélatineux"], [/\binsubstantial\b/g, "immatériel"],
+    [/\bN\/A\b/g, "N/D"], [/ turns\b/g, " tours"], [/(\d)%/g, "$1 %"]];
+const DCSS_RE_LIGNE_STAT = /^( *)(Power|Damage|Accuracy|Range|Noise|Defences|Resists|Cooldown|Max HP loss|Charge time|Bonus AC|Self drain): ?(.*)$/;
+const DCSS_RE_LIGNE_NIVEAU = /^Level: (\d+)(\s+)Schools?: ([A-Za-z/]+)(?:(\s+)Fail: ?(.*))?$/;
+function traduireStatsSort(texte) {
+    if (!texte.includes("\n") || !/(?:^|\n)(?: *(?:Power|Accuracy|Defences|Resists)|Level: \d+\s+Schools?|  +[A-Z][\w ]*): /.test(texte)) return null;
+    const lignes = texte.split("\n");
+    let change = false;
+    for (let i = 0; i < lignes.length; i++) {
+        const l = lignes[i];
+        if (!l.trim()) continue;
+        let m = l.match(DCSS_RE_LIGNE_NIVEAU);
+        if (m) {
+            if (m[3].split("/").some(e => !Object.prototype.hasOwnProperty.call(DCSS_ECOLES, e))) return null;
+            lignes[i] = `Niveau : ${m[1]}${m[2]}École${m[3].includes("/") ? "s" : ""} : ${ecolesFr(m[3])}` + (m[4] !== undefined ? `${m[4]}Échec : ${valeurStat(m[5])}` : "");
+            change = true; continue;
+        }
+        m = l.match(DCSS_RE_LIGNE_STAT);
+        if (!m) return null;
+        const largeur = Math.max(m[1].length + m[2].length + 1, 10);
+        const fr = DCSS_STATS_SORT[m[2]];
+        lignes[i] = fr.padStart(largeur) + " : " + valeurStat(m[3]);
+        change = true;
+    }
+    return change ? lignes.join("\n") : null;
+}
+function valeurStat(v) {
+    let r = v;
+    for (const [re, fr] of DCSS_VALEURS_SORT) r = r.replace(re, fr);
+    return r;
+}
+
 function traduireChaine(texte) {
     if (typeof texte !== "string" || texte.length === 0) return texte;
     // Ne jamais transformer les nœuds qui ne contiennent que des espaces :
@@ -65,6 +112,8 @@ function traduireChaine(texte) {
     if (texte.trim().length === 0) return texte;
     // Une seule cellule UI ne devrait jamais contenir autant de texte.
     if (texte.length > DCSS_MAX_TEXTE_SOURCE) return texte;
+    const stats = traduireStatsSort(texte);
+    if (stats !== null) return stats;
 
     if (Object.prototype.hasOwnProperty.call(DCSS_DICTIONNAIRE, texte)) {
         return DCSS_DICTIONNAIRE[texte];

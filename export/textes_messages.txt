@@ -46,6 +46,12 @@ FR: Il y a des monstres à proximité !
 EN: There's no one nearby to share it with.
 FR: Personne à proximité avec qui partager cela.
 
+EN: Now is no time to get drunk.
+FR: Ce n’est pas le moment de s’enivrer.
+
+EN: Xom even heals you! (How generous.)
+FR: Xom va même jusqu’à vous soigner ! (Quelle générosité.)
+
 EN: Things that are here:
 FR: Objets présents ici :
 
