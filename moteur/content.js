@@ -340,6 +340,7 @@ if (DCSS_SORTS_EN && DCSS_RE_PARCHEMIN) {
 // pour que ni le nom ni l'école (Hexes, Necromancy...) ne soient traduits par les règles générales.
 const DCSS_RE_UNE_LIGNE_SORT = (DCSS_SORTS_EN && DCSS_RE_LIGNE_SORT) ? new RegExp(DCSS_RE_LIGNE_SORT.source) : null;
 function estLigneDeSort(ligne) {
+    if (typeof globalThis.DCSS_EST_LIGNE_CAPACITE === "function" && globalThis.DCSS_EST_LIGNE_CAPACITE(ligne)) return false;
     const m = DCSS_RE_UNE_LIGNE_SORT.exec(ligne);
     return !!m && (m[3].length >= 2 || !!m[4]);
 }

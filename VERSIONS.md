@@ -11,6 +11,12 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.34 — menu des capacités
+
+- Menu des capacités (a) : en-tête (« Capacité - faire quoi ? », « Coût », « Échec ») et colonne des coûts (Instantané, Délai, Piété, Souffle, Épuisement, MP permanents…) traduits, colonnes conservées.
+- Noms des capacités : 125 noms traduits (`donnees/interface/noms_capacites.js`) ; ceux qui sont aussi des noms de sorts restent en anglais (Dig, Brothers in Arms, souffles…).
+- Moteur : une ligne du menu des capacités n'est plus prise pour une ligne du menu des sorts quand le nom existe aussi comme sort (« Dig », « Trog's Hand ») ; elle n'est donc plus laissée entièrement en anglais.
+
 ## 0.33 — largeur des menus d'objets
 
 - Haut et bas des menus : le jeu complète ces lignes à une largeur fixe et la fenêtre prend la largeur de la plus longue. Quand une traduction est plus longue que l'anglais (mot en surbrillance comme « évoquer »), autant d'espaces sont retirés dans les grands blancs de la même ligne : la fenêtre garde sa taille d'origine (relevé en partie 0.35 : menu « utiliser » élargi).

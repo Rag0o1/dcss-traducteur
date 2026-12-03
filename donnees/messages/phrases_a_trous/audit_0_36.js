@@ -42,6 +42,34 @@
     X(/^Magnetic shrapnel attaches itself to (.+)\.$/, m => { const t = traduit(m[1]); return t ? `Des éclats magnétiques s’accrochent à ${t.replace(/^le /, "au ").replace(/^les /, "aux ").replace(/^à /, "")}.`.replace("à au ", "au ").replace("à aux ", "aux ") : null; });
     X(/^(.+)!!!$/, m => { const t = traduit(m[1] + "!!"); return t ? t + "!" : null; });
 
+    // --- Menu des capacités (a) : colonnes fixes nom (31) + coût (32) + échec ---
+    X(/^Ability - (do|describe) what\?\s+Cost\s+(?:Failure|Échec)\s*$/, m =>
+        `${m[1] === "do" ? "Capacité - faire quoi ?" : "Capacité - décrire quoi ?"}`.padEnd(36) + "Coût".padEnd(32) + "Échec");
+    const COUT = { "Instant": "Instantané", "Delay": "Délai", "Drain": "Drain", "Breath": "Souffle", "Noise": "Bruit", "Torment": "Tourment",
+        "Injury": "Blessure", "Exhaustion": "Épuisement", "Bound item": "Objet lié", "MP": "MP", "None": "Aucun" };
+    const cout = c => {
+        let q;
+        if (COUT[c]) return COUT[c];
+        if (Object.values(COUT).includes(c) || c === "Drainage") return c === "Drainage" ? "Drain" : c;
+        if ((q = c.match(/^(\d+) (MP|HP)$/))) return c;
+        if ((q = c.match(/^Piety(\+*)$/))) return "Piété" + q[1];
+        if ((q = c.match(/^(\d+) Gold$/))) return `${q[1]} or`;
+        if ((q = c.match(/^Permanent MP \((\d+) left\)$/))) return `MP permanents (${q[1]} restants)`;
+        if ((q = c.match(/^Contam \(up to (\d+)%\)$/))) return `Contam. (jusqu’à ${q[1]} %)`;
+        if ((q = c.match(/^(\d+)\/(\d+) uses available$/))) return `${q[1]}/${q[2]} utilisations`;
+        return null;
+    };
+    const RE_CAPACITE = /^(\s*[a-zA-Z] - )(\S.*?)  +(\S.*?)  +(\d+%.*)$/;
+    // Une ligne du menu des capacités n'est pas une ligne de sort, même si le nom existe aussi comme sort (Dig, Berserk…).
+    globalThis.DCSS_EST_LIGNE_CAPACITE = l => { const m = l.match(RE_CAPACITE); return !!m && m[3].trim().split(", ").every(c => cout(c) !== null); };
+    X(RE_CAPACITE, m => {
+        const nom = m[2].trim(), couts = m[3].trim();
+        const c = couts ? couts.split(", ").map(cout) : [];
+        if (c.some(x => x === null)) return null;
+        const n = traduit(nom) || nom, cf = c.join(", ");
+        return m[1] + (n.length >= 31 ? n + " " : n.padEnd(31)) + " " + (cf.length >= 32 ? cf + " " : cf.padEnd(32)) + m[4];
+    });
+
     // --- Menus d'objets ---
     // Bas du menu « utiliser » : « [!] read|quaff|evoke », un mode en surbrillance (morceaux séparés).
     const MODES = { "equip": "équiper", "wield": "brandir", "wear": "porter", "put on": "mettre", "quaff": "boire", "read": "lire", "evoke": "évoquer",

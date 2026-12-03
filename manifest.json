@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "DCSS Traducteur",
-  "version": "0.33",
+  "version": "0.34",
   "description": "Couche de traduction française pour DCSS Web",
   "content_scripts": [
     {
@@ -61,6 +61,7 @@
         "donnees/messages/divers.js",
         "donnees/interface/commandes_aide.js",
         "donnees/interface/libelles.js",
+        "donnees/interface/noms_capacites.js",
         "donnees/interface/astuces.js",
         "donnees/interface/astuces_morceaux.js",
         "donnees/interface/astuces_morceaux2.js",
