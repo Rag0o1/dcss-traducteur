@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "DCSS Traducteur",
-  "version": "0.34.2",
+  "version": "0.35",
   "description": "Couche de traduction française pour DCSS Web",
   "content_scripts": [
     {
@@ -54,6 +54,7 @@
         "donnees/messages/phrases_a_trous/audit_0_17_10.js",
         "donnees/messages/phrases_a_trous/audit_0_17_16.js",
         "donnees/messages/phrases_a_trous/audit_0_36.js",
+        "donnees/messages/phrases_a_trous/releves.js",
         "donnees/messages/phrases_a_trous/boutiques.js",
         "donnees/messages/phrases_a_trous/armes_bruits_sons.js",
         "donnees/messages/phrases_a_trous/tutoriel.js",

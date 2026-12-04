@@ -444,7 +444,7 @@
         let nom = e.name;
         let genre = e.gender;
         let article = e.article;
-        const voy = /^[aeiouyéèêâîôûœh]/i.test(nom);
+        const voy = typeof globalThis.DCSS_ELIDE === "function" ? globalThis.DCSS_ELIDE(nom) : /^[aeiouyéèêâîôûœh]/i.test(nom);
         if (acteur.suffixe) {
             const t = { simulacrum: "simulacre", zombie: "zombie", skeleton: "squelette", draugr: "draugr" }[acteur.suffixe];
             nom = t + " " + (voy ? "d’" : "de ") + nom;
@@ -584,6 +584,9 @@
     // ---- Lignes « monstre en vue » : « a faun, wielding a +0 sling (asleep, 76% to hit) » ---
     const ETATS = {
         "asleep": "endormi", "wandering": "errant", "hasn't noticed you": "ne vous a pas remarqué",
+        "extremely poisoned": "extrêmement empoisonné", "weak": "affaibli", "strong": "fort", "summoned": "convoqué",
+        "frenzied and wild": "frénétique et sauvage", "lightly drained": "légèrement drainé", "ally target": "cible alliée",
+        "reflecting blocked projectiles": "renvoie les projectiles bloqués",
         "not watching you": "ne vous regarde pas", "water": "dans l’eau", "steam": "vapeur", "poison gas": "gaz toxique",
         "poisoned": "empoisonné", "very poisoned": "gravement empoisonné", "blind": "aveugle", "inspiring fear": "inspire la peur",
         "ally target": "cible alliée", "minion": "sbire", "friendly": "amical", "mesmerising": "hypnotisant",
@@ -602,6 +605,7 @@
         if ((m = e1.match(/^(\d+)% to hit and (\d+)% to hit with your grab and squeeze$/))) return `${m[1]} % de toucher et ${m[2]} % avec votre prise et étreinte`;
         if ((m = e1.match(/^fire blocked by (?:a|the) translucent stone wall$/))) return "feu bloqué par un mur de pierre translucide";
         if ((m = e1.match(/^chance to affect: (\d+)%$/))) return `chance d’affecter : ${m[1]} %`;
+        if ((m = e1.match(/^chance to weaken: (\d+)%$/))) return `chance d’affaiblir : ${m[1]} %`;
         if (Object.prototype.hasOwnProperty.call(ETATS, e1)) return ETATS[e1];
         return null;
     }
@@ -616,7 +620,7 @@
         if (!q || d.acteurs.length !== 1) return null;
         let reste = "";
         if (q[1]) {
-            const morceaux = q[1].split(/ and (?=(?:wearing|carrying|quivering|wielding) )/);
+            const morceaux = q[1].split(/(?: and|,) (?=(?:wearing|carrying|quivering|wielding) )/);
             const sortie = [];
             for (const mc of morceaux) {
                 const k = mc.match(/^(wielding|wearing|carrying|quivering) (.+)$/);
@@ -636,6 +640,7 @@
                     if (ps.every(x => x !== null)) o = ps.join(" et ");
                 }
                 if (o === null) return null;
+                if (k[1] === "quivering" && !/^(?:une? |l[ae’'] |les |des |\d)/.test(o)) o = "des " + o;   // « avec en carquois des pierres »
                 sortie.push(`${verbe} ${o}${acc ? acc[2] : ""}`);
             }
             reste = ", " + sortie.join(" et ");

@@ -95,7 +95,7 @@
         else if ((m = s.match(/^(\d+)\s+/))) { qty = m[1]; s = s.slice(m[0].length); }
         if ((m = s.match(/^([+-]\d+)\s+/))) { bonus = m[1]; s = s.slice(m[0].length); }
         let fr = null, genre = "m", pluriel = false;
-        const DIVERS = { "condenser vane": ["ailette de condensation", "f"], "lightning rod": ["paratonnerre", "m"], "phantom mirror": ["miroir fantôme", "m"],
+        const DIVERS = { "condenser vane": ["ailette de condensation", "f"], "lightning rod": ["paratonnerre", "m"], "tin of tremorstones": ["boîte de pierres de tremblement", "f"], "phantom mirror": ["miroir fantôme", "m"],
             "tin trumpet": ["trompette en fer-blanc", "f"], "box of beasts": ["boîte de bêtes", "f"], "sack of spiders": ["sac d’araignées", "m"], "crystal ball of energy": ["boule de cristal d’énergie", "f"],
             "orb of pyromania": ["orbe de pyromanie", "m"], "manual": ["manuel", "m"], "phial of floods": ["fiole de déluges", "f"], "spellbooks": ["livres de sorts", "m"], "runes": ["runes", "f"], "gems": ["gemmes", "f"], "manuals": ["manuels", "m"], "gold": ["or", "m"], "unknown magical staves": ["bâtons magiques inconnus", "m"],
             "weapon of protection": ["arme de protection", "f"], "assassin centipede": ["mille-pattes assassin", "m"], "thick runed staff": ["bâton épais runique", "m"], "twisted onyx ring": ["anneau d’onyx torsadé", "m"], "pair of runed gloves": ["paire de gants runiques", "f"],
@@ -409,7 +409,7 @@
         const o = p.map(x => ligneObjet(x) || (tr(x) !== x ? tr(x) : null));
         return o.includes(null) ? null : `Repéré : ${o.join(" et ")}.`;
     });
-    const LIEUX = { "Lair": "le Lair", "Shoals": "les Shoals", "Spider Nest": "le Spider Nest", "Dungeon": "le Dungeon", "Orcish Mines": "les Orcish Mines", "Swamp": "le Swamp", "Snake Pit": "la Snake Pit", "Vaults": "les Vaults", "Crypt": "la Crypt", "Elven Halls": "les Elven Halls" };
+    const LIEUX = { "Lair": "le Lair", "Shoals": "les Shoals", "Spider Nest": "le Spider Nest", "Dungeon": "le Dungeon", "Orcish Mines": "les Orcish Mines", "Swamp": "le Swamp", "Snake Pit": "le Snake Pit", "Vaults": "les Vaults", "Crypt": "la Crypt", "Elven Halls": "les Elven Halls" };
     R(/^There is (a|an) (stone staircase|staircase|hole|crawl-hole|escape hatch|portal) (back )?to the (.+?) here\.$/, m => {
         const l = LIEUX[m[4]]; if (!l) return null;
         const nom = { "stone staircase": "un escalier de pierre", staircase: "un escalier", hole: "un trou", "crawl-hole": "un boyau", "escape hatch": "une trappe de secours", portal: "un portail" }[m[2]];

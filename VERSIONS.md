@@ -11,6 +11,13 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.35 — premier relevé automatique
+
+- Relevé du 04/12 (4 parties en spectateur, 0.35 et trunk) : nouveau fichier `phrases_a_trous/releves.js`. Fin de description de monstre coupée par une couleur (« , empoisonné, affaibli, 87 % de toucher) »), messages (brume lumineuse, prisme explosif, canal impie, ombres spectrales qui se dissipent, marionnette, racines, arbre en feu, « pelote d'épingles », chute dans un puits, rencontres avec description et armes dansantes), menu « préparer » (Utiliser / Évoquer / Capacité), objets liés par Ashenzari (« (porté, lié) »), aides de touches (toutes les capacités, inventaire, mode focus…), boîte de pierres de tremblement.
+- Descriptions de monstres : états « chance d'affaiblir », fort, convoqué, frénétique et sauvage, légèrement drainé, extrêmement empoisonné ; découpe « brandissant X, portant Y et … » ; « avec en carquois des pierres ».
+- Moteur : pas d'élision devant « y » + voyelle (« le simulacre de yak »).
+- Le Snake Pit (masculin, comme décidé) ; chien et sentinelle de l'enfer en minuscule.
+
 ## 0.34.2 — en-têtes de catégories des menus d'objets
 
 - « Bijoux (go to first with "=) » et les autres en-têtes de catégories gardent exactement la longueur de la ligne anglaise (« 1er avec », « tout avec ») : ils n'élargissent plus les menus d'inventaire et d'équipement (relevé en partie : menu « retirer » 640 → 644 px). « Bâtons magiques » et « Armes à distance » étaient à moitié traduits dans ces en-têtes.

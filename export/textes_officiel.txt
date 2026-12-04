@@ -893,7 +893,7 @@ EN: A staircase leading to the Slime Pits.
 FR: Cet escalier descend dans le Gouffre des Slimes.
 
 EN: A staircase leading to the Snake Pit.
-FR: Cet escalier descend dans la Snake Pit.
+FR: Cet escalier descend dans le Snake Pit.
 
 EN: A staircase leading to the Swamp.
 FR: Cet escalier mène au Swamp.
@@ -1994,7 +1994,7 @@ EN: Most adventurers find the Lair of Beasts to be an exciting change of climate
 FR: La plupart des aventuriers trouvent que le Lair of Beasts est un changement de climat excitant. Et effectivement, il y a quelque chose à dire sur le fait d’être encorné, déchiqueté et dévoré plutôt que tranché, brûlé ou poignardé.
 
 EN: Most adventurers find the Lair of Beasts to be an exciting change of climate. And indeed, there is something to be said about getting gored, mauled and eaten rather than sliced, burnt or stabbed. The Lair contains the entrances to one of the Swamp or the Shoals, one of the Snake Pit or the Spider Nest, and to the Pits of Slime.
-FR: La plupart des aventuriers trouvent que le Lair of Beasts est un changement de climat excitant. Et effectivement, il y a quelque chose à dire sur le fait d’être encorné, déchiqueté et dévoré plutôt que tranché, brûlé ou poignardé. Le Lair contient les entrées de l’un des deux, le Swamp ou les Bancs, de l’un des deux, la Snake Pit ou le Spider Nest, ainsi que des Fosses de slime.
+FR: La plupart des aventuriers trouvent que le Lair of Beasts est un changement de climat excitant. Et effectivement, il y a quelque chose à dire sur le fait d’être encorné, déchiqueté et dévoré plutôt que tranché, brûlé ou poignardé. Le Lair contient les entrées de l’un des deux, le Swamp ou les Bancs, de l’un des deux, le Snake Pit ou le Spider Nest, ainsi que des Fosses de slime.
 
 EN: Moves the map cursor back to your current position.
 FR: Replace le curseur de carte à votre position actuelle.

@@ -63,7 +63,7 @@
         "brimstone fiend": { name: "démon de soufre", gender: "m", article: "le " },
         "executioner": { name: "bourreau", gender: "m", article: "le " },
         "Executioner": { name: "bourreau", gender: "m", article: "le " },
-        "hell sentinel": { name: "sentinelle de l’Enfer", gender: "f", article: "la " },
+        "hell sentinel": { name: "sentinelle de l’enfer", gender: "f", article: "la " },
         "tzitzimitl": { name: "tzitzimitl", gender: "m", article: "le " },
         "herald of the abyss": { name: "héraut de l’Abyss", gender: "m", article: "le " },
         "black draconian": { name: "draconien noir", gender: "m", article: "le " },
@@ -254,7 +254,7 @@
         "harpy": { name: "harpie", gender: "f", article: "la " },
         "haunted armour": { name: "armure hantée", gender: "f", article: "l’" },
         "hell hog": { name: "porc infernal", gender: "m", article: "le " },
-        "hell hound": { name: "chien de l’Enfer", gender: "m", article: "le " },
+        "hell hound": { name: "chien de l’enfer", gender: "m", article: "le " },
         "hell knight": { name: "chevalier infernal", gender: "m", article: "le " },
         "hell lord": { name: "seigneur infernal", gender: "m", article: "le " },
         "hell rat": { name: "rat infernal", gender: "m", article: "le " },
@@ -852,7 +852,7 @@
     const LIEUX_DE = {
         "Dungeon": "du Dungeon", "Lair of Beasts": "du Lair of Beasts", "Orcish Mines": "des Orcish Mines",
         "Elven Halls": "des Elven Halls", "Vaults": "des Vaults", "Depths": "des Depths",
-        "Crypt": "de la Crypt", "Swamp": "du Swamp", "Shoals": "des Shoals", "Snake Pit": "de la Snake Pit",
+        "Crypt": "de la Crypt", "Swamp": "du Swamp", "Shoals": "des Shoals", "Snake Pit": "du Snake Pit",
         "Spider Nest": "du Spider Nest", "Slime Pits": "des Slime Pits",
         "Tomb of the Ancients": "de la Tomb of the Ancients", "Temple": "du Temple", "Abyss": "de l’Abyss",
         "Pandemonium": "du Pandemonium", "Zot": "de Zot", "Realm of Zot": "du Realm of Zot"

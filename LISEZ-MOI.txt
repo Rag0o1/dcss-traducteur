@@ -1,4 +1,4 @@
-DCSS TRADUCTEUR (version 0.34.2)
+DCSS TRADUCTEUR (version 0.35)
 ==============================
 
 Extension Navigateur qui traduit DCSS Web en français. Elle ne modifie pas le jeu :

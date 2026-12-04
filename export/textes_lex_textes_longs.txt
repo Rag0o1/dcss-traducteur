@@ -464,7 +464,7 @@ EN: The cloud will be displaced to a nearby tile if any other entity steps into 
 FR: Le nuage sera déplacé vers une case proche si une autre entité y entre, ou s’il n’y a aucune cible valide à portée quand vous y entrez.
 
 EN: The corridors of the Snake Pit are home to all varieties of serpent, and are inhabited by a society of powerful nagas and salamanders.
-FR: Les couloirs de la Snake Pit abritent toutes sortes de serpents et sont habités par une société de puissants nagas et de salamandres.
+FR: Les couloirs du Snake Pit abritent toutes sortes de serpents et sont habités par une société de puissants nagas et de salamandres.
 
 EN: The crumbling, web-choked caverns of the Spider Nest are packed with poisonous arthropods and assorted creepy-crawlies.
 FR: Les cavernes en ruine envahies de toiles du Spider Nest regorgent d’arthropodes venimeux et de bestioles rampantes en tout genre.

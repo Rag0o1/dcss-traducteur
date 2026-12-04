@@ -164,7 +164,7 @@ EN: Executioner
 FR: bourreau
 
 EN: hell sentinel
-FR: sentinelle de l’Enfer
+FR: sentinelle de l’enfer
 
 EN: tzitzimitl
 FR: tzitzimitl
@@ -737,7 +737,7 @@ EN: hell hog
 FR: porc infernal
 
 EN: hell hound
-FR: chien de l’Enfer
+FR: chien de l’enfer
 
 EN: hell knight
 FR: chevalier infernal

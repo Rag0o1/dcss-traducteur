@@ -2312,10 +2312,10 @@ EN: a staircase to the Slime Pits
 FR: un escalier vers les Slime Pits
 
 EN: A staircase to the Snake Pit
-FR: Un escalier vers la Snake Pit
+FR: Un escalier vers le Snake Pit
 
 EN: a staircase to the Snake Pit
-FR: un escalier vers la Snake Pit
+FR: un escalier vers le Snake Pit
 
 EN: A staircase to the Swamp
 FR: Un escalier vers le Swamp

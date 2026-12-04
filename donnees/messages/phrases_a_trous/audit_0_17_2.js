@@ -10,7 +10,7 @@
     const traduit = (en) => { const r = T1(en); return r && r !== en ? r : null; };
 
     const BR = { "the Dungeon": "le Dungeon", "the Temple": "le Temple", "the Lair of Beasts": "le Lair of Beasts", "the Orcish Mines": "les Orcish Mines", "the Hive": "la Hive",
-        "the Vaults": "les Vaults", "the Snake Pit": "la Snake Pit", "the Swamp": "le Swamp", "the Shoals": "les Shoals", "the Spider Nest": "le Spider Nest",
+        "the Vaults": "les Vaults", "the Snake Pit": "le Snake Pit", "the Swamp": "le Swamp", "the Shoals": "les Shoals", "the Spider Nest": "le Spider Nest",
         "the Slime Pits": "les Slime Pits", "the Elven Halls": "les Elven Halls", "the Depths": "les Depths", "the Realm of Zot": "le Realm of Zot",
         "the Abyss": "l’Abyss", "Pandemonium": "le Pandemonium", "the Crypt": "la Crypt", "the Tomb": "la Tomb", "the Ossuary": "l’Ossuary", "the Sewer": "le Sewer",
         "the Ice Cave": "l’Ice Cave", "the Volcano": "le Volcano", "the Bazaar": "le Bazaar", "the Labyrinth": "le Labyrinth", "the Gauntlet": "le Gauntlet" };
