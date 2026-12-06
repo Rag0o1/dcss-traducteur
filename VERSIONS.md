@@ -16,6 +16,7 @@ Chaque version est décrite ci-dessous, la plus récente en premier.
 - Nouvel outil `outils/verifier.py` (à lancer après `outils/exporter.js`) : cases à trous cohérentes, sigles anglais, apostrophes et guillemets typographiques, espace avant ! ? ;, nombres conservés, longueur des libellés.
 - 27 mutations avec une apostrophe droite corrigées (’).
 - Magie de Summoning = « Convocation » (et non « Invocation ») dans les mutations.
+- Élision : « yeux » s’élide (« d’yeux »), contrairement à « yak » ou « yéti ».
 
 ## 0.36 — noms de sorts en anglais partout
 
