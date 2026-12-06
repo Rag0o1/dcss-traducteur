@@ -14,4 +14,6 @@ const traductions = Object.assign(
             && nom !== (globalThis.DCSS_SORTS_EN_ACTIF ? "sorts" : "sorts_noms_anglais"))
         .map(([, categorie]) => categorie)
 );
+// Les textes réécrits avec le nom anglais passent devant toutes les autres catégories (seules les corrections du joueur passent après).
+if (globalThis.DCSS_SORTS_EN_ACTIF) Object.assign(traductions, globalThis.DCSS_TRADUCTIONS.sorts_noms_anglais, globalThis.DCSS_TRADUCTIONS.perso);
 console.log("Base de traduction chargée :", Object.keys(traductions).length, "textes", globalThis.DCSS_SORTS_EN_ACTIF ? "(noms de sorts en anglais)" : "(noms de sorts en français)");

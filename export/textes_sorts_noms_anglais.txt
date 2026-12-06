@@ -1,8 +1,8 @@
 EN: Air Elementalists have learned the Shock spell. Their electrical magic can harm groups of foes, while their air spells assist in fighting or fleeing enemies.
-FR: Les Élementalistes de l'Air ont appris le sort Shock. Plus tard, le livre de l'Air leur fournira la flexibilité nécessaire à leur survie.
+FR: Les Élémentalistes de l’Air connaissent le sort Shock. Leur magie électrique peut blesser des groupes d’ennemis, tandis que leurs sorts d’air aident à combattre ou à fuir.
 
 EN: Necromancers start out with the Soul Splinter spell. Eventually, they can turn the dead into allies and use the life force of the living to restore themselves.
-FR: Les Nécromanciens sont des sorciers spécialisés dans la magie des morts. Ils connaissent le sort Soul Splinter.
+FR: Les Nécromanciens commencent avec le sort Soul Splinter. Ils pourront ensuite transformer les morts en alliés et utiliser la force vitale des vivants pour se restaurer.
 
 EN: When you kill a living monster with a stab attack, they may rise again to serve you as a vampiric thrall. Thralls possess all the abilities they had in life, but are undead, and gain a vampiric bite attack as well as increased melee damage against sleeping foes. Spellcaster thralls will also gain knowledge of the Vampiric Draining spell. You can only create a thrall if you do not have one already, and they will inevitably turn to dust after a short time.
 FR: Lorsque vous tuez un monstre vivant par une attaque furtive, il peut se relever pour vous servir comme esclave vampirique. Les esclaves possèdent toutes les capacités qu’ils avaient de leur vivant, mais sont morts-vivants, et gagnent une morsure vampirique ainsi que des dégâts de mêlée accrus contre les ennemis endormis. Les esclaves lanceurs de sorts connaîtront aussi le sort Vampiric Draining. Vous ne pouvez créer un esclave que si vous n’en avez pas déjà un, et il tombera inévitablement en poussière après peu de temps.
@@ -32,10 +32,43 @@ EN: ~Reavers start with a weapon of their choice and deadly magic to supplement 
 FR: Les Saccageurs commencent avec l’arme de leur choix et une magie mortelle pour la compléter en cas de besoin. Ils commencent avec le sort Kiss of Death.
 
 EN: ~Your Infernal Servant ability is replaced with Globe of Annihilation, allowing you to hurl slow-moving spheres of intense destructive force that detonate in an enormous blast of your characteristic Destruction.
-FR: Votre capacité Serviteur infernal est remplacée par Globe of Annihilation, qui vous permet de lancer des sphères lentes d’une intense force destructrice qui détonent en une énorme explosion de votre Destruction caractéristique.
+FR: Votre capacité Infernal Servant est remplacée par Globe of Annihilation, qui vous permet de lancer des sphères lentes d’une intense force destructrice qui détonent en une énorme explosion de votre Destruction caractéristique.
 
 EN: A parchment of Blink.
 FR: Un parchemin de Blink.
 
 EN: Attempts to banish a creature into the Abyss. If the attempt succeeds, you gain some piety and the creature's full experience value. Even creatures that resist are left malmutated and weakened by the brush with the Abyss. Invocations skill makes Banishment harder to resist.
 FR: Tente de bannir une créature dans l’Abyss. Si la tentative réussit, vous gagnez de la piété et la totalité de la valeur d’expérience de la créature. Même les créatures qui résistent en sortent malmutées et affaiblies par ce contact avec l’Abyss. La compétence Invocations rend Banishment plus difficile à repousser.
+
+EN: Earth Elementalists know the Sandblast spell, and can later learn more earthen spells suitable for subtle stabbing or brute-force blasting.
+FR: Les Élémentalistes de la Terre connaissent le sort Sandblast et peuvent apprendre ensuite d’autres sorts de terre, adaptés aux attaques furtives comme aux explosions brutales.
+
+EN: Fire Elementalists have learned the Foxfire spell. Their other starting spells are likewise focused on fiery and explosive destruction.
+FR: Les Élémentalistes du Feu connaissent le sort Foxfire. Leurs autres sorts de départ sont tout aussi centrés sur la destruction par le feu et les explosions.
+
+EN: Ice Elementalists begin with the Freeze spell. Their later spells provide strong offence and defence, but may restrict their movement.
+FR: Les Élémentalistes de la Glace commencent avec le sort Freeze. Leurs sorts suivants offrent une forte attaque et défense, mais peuvent restreindre leurs mouvements.
+
+EN: Instantly heals any and all wounds suffered by the caster, but also permanently damages their health, to a degree dependent on (and inversely related to) power. It is powerful enough to cancel the effects of Death's Door, although doing so will briefly paralyse the caster. It has no effect on the undead.
+FR: Ce sort soigne instantanément toutes les blessures subies par le lanceur, mais endommage aussi de façon permanente sa santé, à un degré dépendant (et inversement lié) de la puissance. Il est assez puissant pour annuler les effets de Death's Door, mais le lanceur sera alors brièvement paralysé. Il n’a aucun effet sur les morts-vivants.
+
+EN: It is powerful enough to cancel the effects of Death's Door, although doing so will briefly paralyse the caster. It has no effect on the undead.
+FR: Il est assez puissant pour annuler les effets de Death's Door, mais le lanceur sera alors brièvement paralysé. Il n’a aucun effet sur les morts-vivants.
+
+EN: Mephitic Cloud covers an area in noxious fumes when cast, and you'll be able to see the area it affects as you target it. Try to catch multiple enemies in a single cloud in order to be more efficient with your magic.
+FR: Mephitic Cloud couvre de fumées nocives la zone sur laquelle il est jeté, et vous pourrez voir la zone affectée pendant la visée. Essayez de prendre plusieurs ennemis dans un seul nuage pour optimiser l’utilisation de votre magie.
+
+EN: Summoners are able to cast Summon Small Mammal from the start, and begin with spells to summon stronger and more exotic allies in their library.
+FR: Les Invocateurs peuvent lancer Summon Small Mammal dès le début, et commencent avec, dans leur bibliothèque, des sorts pour convoquer des alliés plus forts et plus exotiques.
+
+EN: Blocks any translocations attempted by the affected target, be they voluntary or not. This includes even some cross-plane effects, although notably not Banishment.
+FR: Bloque toute translocation tentée par la cible affectée, volontaire ou non. Cela inclut même certains effets inter-plans, mais pas Banishment.
+
+EN: Twists a creature's body with mutagenic corruption, doing a small amount of damage and inflicting a transient mutation. If the target is already suffering from multiple transient mutations, it will inflict Vitrify instead.
+FR: Tord le corps d’une créature d’une corruption mutagène, infligeant quelques dégâts et une mutation transitoire. Si la cible subit déjà plusieurs mutations transitoires, elle subit Vitrify à la place.
+
+EN: Evoke Invisibility
+FR: Évoquer Invisibility
+
+EN: Upheaval
+FR: Upheaval

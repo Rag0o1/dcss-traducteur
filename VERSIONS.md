@@ -11,6 +11,12 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.36 — noms de sorts en anglais partout
+
+- Moteur : les textes réécrits avec le nom anglais des sorts (`sorts/textes_noms_anglais.js`) passent devant toutes les autres catégories ; avant, une catégorie chargée plus tard pouvait remettre le nom traduit (« Serviteur infernal »).
+- 11 textes ajoutés qui traduisaient encore un nom de sort : Sandblast, Foxfire, Freeze (métiers), Death's Door, Mephitic Cloud, Summon Small Mammal, Banishment, Vitrify, Upheaval, « Évoquer Invisibility ».
+- Textes des Élémentalistes de l'Air et des Nécromanciens alignés sur la traduction actuelle (apostrophe typographique).
+
 ## 0.35.1 — corrections
 
 - Textes exacts de `phrases_a_trous/releves.js` rangés dans le dictionnaire (catégorie `releves`) au lieu d'une règle qui testait chaque texte.
