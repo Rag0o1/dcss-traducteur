@@ -11,6 +11,12 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.36.1 — contrôle qualité
+
+- Nouvel outil `outils/verifier.py` (à lancer après `outils/exporter.js`) : cases à trous cohérentes, sigles anglais, apostrophes et guillemets typographiques, espace avant ! ? ;, nombres conservés, longueur des libellés.
+- 27 mutations avec une apostrophe droite corrigées (’).
+- Magie de Summoning = « Convocation » (et non « Invocation ») dans les mutations.
+
 ## 0.36 — noms de sorts en anglais partout
 
 - Moteur : les textes réécrits avec le nom anglais des sorts (`sorts/textes_noms_anglais.js`) passent devant toutes les autres catégories ; avant, une catégorie chargée plus tard pouvait remettre le nom traduit (« Serviteur infernal »).

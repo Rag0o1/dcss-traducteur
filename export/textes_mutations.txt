@@ -506,13 +506,13 @@ EN: You cannot drink.
 FR: Vous ne pouvez pas boire.
 
 EN: You cannot equip rings or amulets.
-FR: Vous ne pouvez pas équiper d'anneaux ni d'amulettes.
+FR: Vous ne pouvez pas équiper d’anneaux ni d’amulettes.
 
 EN: You cannot study or cast Air magic.
-FR: Vous ne pouvez pas étudier ni lancer de sorts d'Air.
+FR: Vous ne pouvez pas étudier ni lancer de sorts d’Air.
 
 EN: You cannot study or cast Alchemy magic.
-FR: Vous ne pouvez pas étudier ni lancer de sorts d'Alchimie.
+FR: Vous ne pouvez pas étudier ni lancer de sorts d’Alchimie.
 
 EN: You cannot study or cast Conjurations magic.
 FR: Vous ne pouvez pas étudier ni lancer de sorts de Conjuration.
@@ -536,7 +536,7 @@ EN: You cannot study or cast Necromancy magic.
 FR: Vous ne pouvez pas étudier ni lancer de sorts de Nécromancie.
 
 EN: You cannot study or cast Summoning magic.
-FR: Vous ne pouvez pas étudier ni lancer de sorts d'Invocation.
+FR: Vous ne pouvez pas étudier ni lancer de sorts de Convocation.
 
 EN: You cannot study or cast Translocations magic.
 FR: Vous ne pouvez pas étudier ni lancer de sorts de Translocation.
@@ -554,7 +554,7 @@ EN: You cannot voluntarily change form.
 FR: Vous ne pouvez pas changer volontairement de forme.
 
 EN: You cannot wear armour.
-FR: Vous ne pouvez pas porter d'armure.
+FR: Vous ne pouvez pas porter d’armure.
 
 EN: You cover ground extremely slowly.
 FR: Vous parcourez le terrain extrêmement lentement.
@@ -566,10 +566,10 @@ EN: You cover ground very slowly.
 FR: Vous parcourez le terrain très lentement.
 
 EN: You discover more artefacts.
-FR: Vous découvrez davantage d'artefacts.
+FR: Vous découvrez davantage d’artefacts.
 
 EN: You discover slightly more artefacts.
-FR: Vous découvrez légèrement plus d'artefacts.
+FR: Vous découvrez légèrement plus d’artefacts.
 
 EN: You do not regenerate when monsters are visible.
 FR: Vous ne régénérez pas lorsque des monstres sont visibles.
@@ -605,13 +605,13 @@ EN: You frequently scream uncontrollably at those who injure you.
 FR: Vous hurlez fréquemment de façon incontrôlable sur ceux qui vous blessent.
 
 EN: You gain AC when you inflict magical misfortune on nearby enemies.
-FR: Vous gagnez de l'AC lorsque vous infligez un malheur magique aux ennemis proches.
+FR: Vous gagnez de l’AC lorsque vous infligez un malheur magique aux ennemis proches.
 
 EN: You gain doubled healing and magic from potions.
 FR: Les potions vous rendent deux fois plus de santé et de magie.
 
 EN: You gain extra lives every three experience levels.
-FR: Vous gagnez des vies supplémentaires tous les trois niveaux d'expérience.
+FR: Vous gagnez des vies supplémentaires tous les trois niveaux d’expérience.
 
 EN: You have a beak for a mouth.
 FR: Vous avez un bec à la place de la bouche.
@@ -629,7 +629,7 @@ EN: You have a moderately thin skeletal structure. (Dex +4, Stealth++)
 FR: Vous avez une structure osseuse modérément fine. (Dex +4, Stealth++)
 
 EN: You have a pair of antennae on your head.
-FR: Vous avez une paire d'antennes sur la tête.
+FR: Vous avez une paire d’antennes sur la tête.
 
 EN: You have a pair of horns on your head.
 FR: Vous avez une paire de cornes sur la tête.
@@ -734,13 +734,13 @@ EN: You have razor-sharp teeth.
 FR: Vous avez des dents acérées comme des rasoirs.
 
 EN: You have razor-sharp toenails.
-FR: Vous avez des ongles d'orteils acérés comme des rasoirs.
+FR: Vous avez des ongles d’orteils acérés comme des rasoirs.
 
 EN: You have sharp fingernails.
 FR: Vous avez des ongles acérés.
 
 EN: You have sharp toenails.
-FR: Vous avez des ongles d'orteils acérés.
+FR: Vous avez des ongles d’orteils acérés.
 
 EN: You have slow reflexes. (EV -10)
 FR: Vous avez des réflexes lents. (EV -10)
@@ -785,7 +785,7 @@ EN: You may rarely emit foul miasma when damaged in melee.
 FR: Vous pouvez rarement émettre un miasme immonde lorsque vous êtes blessé au corps à corps.
 
 EN: You may spread the effect of potions you drink to nearby monsters.
-FR: Vous pouvez propager l'effet des potions que vous buvez aux monstres proches.
+FR: Vous pouvez propager l’effet des potions que vous buvez aux monstres proches.
 
 EN: You move with supernatural speed. (Speed+)
 FR: Vous vous déplacez à une vitesse surnaturelle. (Speed+)
@@ -809,7 +809,7 @@ EN: You perform a melee attack whenever you cast damage-dealing spells.
 FR: Vous effectuez une attaque au corps à corps chaque fois que vous lancez un sort infligeant des dégâts.
 
 EN: You possess an exceptional clarity of mind.
-FR: Vous possédez une clarté d'esprit exceptionnelle.
+FR: Vous possédez une clarté d’esprit exceptionnelle.
 
 EN: You punish those that try to bend your will. (Will+)
 FR: Vous punissez ceux qui tentent de plier votre volonté. (Will+)
@@ -857,7 +857,7 @@ EN: You resist negative energy. (rN+)
 FR: Vous résistez à l’énergie négative. (rN+)
 
 EN: You shall have no god before yourself.
-FR: Vous n'aurez aucun dieu devant vous-même.
+FR: Vous n’aurez aucun dieu devant vous-même.
 
 EN: You sometimes emit foul miasma when damaged in melee.
 FR: Vous émettez parfois un miasme immonde lorsque vous êtes blessé au corps à corps.
@@ -908,13 +908,13 @@ EN: Your body has grown many eyes which may confuse attackers. (Acc +5)
 FR: Votre corps a développé de nombreux yeux qui peuvent désorienter les attaquants. (Acc +5)
 
 EN: Your body is covered in eyes which may confuse attackers. (Acc +7, SInv)
-FR: Votre corps est couvert d'yeux qui peuvent désorienter les attaquants. (Acc +7, SInv)
+FR: Votre corps est couvert d’yeux qui peuvent désorienter les attaquants. (Acc +7, SInv)
 
 EN: Your body sometimes grows weak and slow upon taking damage.
-FR: Votre corps s'affaiblit et ralentit parfois lorsque vous subissez des dégâts.
+FR: Votre corps s’affaiblit et ralentit parfois lorsque vous subissez des dégâts.
 
 EN: Your body sometimes grows weak upon taking damage.
-FR: Votre corps s'affaiblit parfois lorsque vous subissez des dégâts.
+FR: Votre corps s’affaiblit parfois lorsque vous subissez des dégâts.
 
 EN: Your casting is disrupted.
 FR: Votre incantation est perturbée.
@@ -929,19 +929,19 @@ EN: Your cowardice makes you less effective in combat with threatening foes.
 FR: Votre lâcheté vous rend moins efficace au combat contre les ennemis menaçants.
 
 EN: Your demonic aura causes all spilled blood to erupt in flames.
-FR: Votre aura démoniaque fait s'embraser tout le sang répandu.
+FR: Votre aura démoniaque fait s’embraser tout le sang répandu.
 
 EN: Your demonic aura often causes spilled blood to erupt in flames.
-FR: Votre aura démoniaque fait souvent s'embraser le sang répandu.
+FR: Votre aura démoniaque fait souvent s’embraser le sang répandu.
 
 EN: Your demonic aura sometimes causes spilled blood to erupt in flames.
-FR: Votre aura démoniaque fait parfois s'embraser le sang répandu.
+FR: Votre aura démoniaque fait parfois s’embraser le sang répandu.
 
 EN: Your divine heritage dramatically boosts your attributes as you level up.
 FR: Votre héritage divin augmente considérablement vos attributs à mesure que vous gagnez des niveaux.
 
 EN: Your experience applies equally to all skills.
-FR: Votre expérience s'applique à toutes les compétences de manière égale.
+FR: Votre expérience s’applique à toutes les compétences de manière égale.
 
 EN: Your first few attacks do less damage.
 FR: Vos premières attaques infligent moins de dégâts.
@@ -962,7 +962,7 @@ EN: Your large and strong wings let you fly.
 FR: Vos ailes grandes et puissantes vous permettent de voler.
 
 EN: Your lower body shifts to a powerful aquatic tail in water.
-FR: Dans l'eau, votre bas du corps se transforme en une puissante queue aquatique.
+FR: Dans l’eau, votre bas du corps se transforme en une puissante queue aquatique.
 
 EN: Your magical and physical power is enhanced at high health.
 FR: Votre puissance magique et physique est renforcée lorsque vous avez beaucoup de santé.
@@ -1007,13 +1007,13 @@ EN: Your mind is very acute. (Int +8, Str/Dex -2)
 FR: Votre esprit est très vif. (Int +8, Str/Dex -2)
 
 EN: Your movements are less encumbered by armour. (ER -4)
-FR: Vos mouvements sont moins gênés par l'armure. (ER -4)
+FR: Vos mouvements sont moins gênés par l’armure. (ER -4)
 
 EN: Your movements are significantly less encumbered by armour. (ER -6)
-FR: Vos mouvements sont nettement moins gênés par l'armure. (ER -6)
+FR: Vos mouvements sont nettement moins gênés par l’armure. (ER -6)
 
 EN: Your movements are slightly less encumbered by armour. (ER -2)
-FR: Vos mouvements sont légèrement moins gênés par l'armure. (ER -2)
+FR: Vos mouvements sont légèrement moins gênés par l’armure. (ER -2)
 
 EN: Your natural rate of healing is unusually fast.
 FR: Votre vitesse naturelle de guérison est inhabituellement élevée.
@@ -1061,7 +1061,7 @@ EN: Your snake-like lower body moves slowly.
 FR: Votre bas du corps serpentin se déplace lentement.
 
 EN: Your spellcasting is much less encumbered by armour.
-FR: Votre lancement de sorts est beaucoup moins gêné par l'armure.
+FR: Votre lancement de sorts est beaucoup moins gêné par l’armure.
 
 EN: Your spells are a little easier to cast, but a little less powerful.
 FR: Vos sorts sont un peu plus faciles à lancer, mais un peu moins puissants.

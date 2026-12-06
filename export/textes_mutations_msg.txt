@@ -1646,13 +1646,13 @@ EN: You can once more study and cast Forgecraft magic.
 FR: Vous pouvez de nouveau étudier et lancer la magie de Forge.
 
 EN: no summoning magic
-FR: pas de magie d’Invocation
+FR: pas de magie de Convocation
 
 EN: You can no longer study or cast Summoning magic.
-FR: Vous ne pouvez plus étudier ni lancer la magie d’Invocation.
+FR: Vous ne pouvez plus étudier ni lancer la magie de Convocation.
 
 EN: You can once more study and cast Summoning magic.
-FR: Vous pouvez de nouveau étudier et lancer la magie d’Invocation.
+FR: Vous pouvez de nouveau étudier et lancer la magie de Convocation.
 
 EN: no translocations magic
 FR: pas de magie de Translocation
