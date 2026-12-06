@@ -1,0 +1,71 @@
+EN: A glowing mist starts to gather...
+FR: Une brume lumineuse commence à se former…
+
+EN: A tyrant's trap.
+FR: Un piège de tyran.
+
+EN: Restarting spell
+FR: Reprise du sort
+
+EN: You conjure a prism of explosive energy!
+FR: Vous faites apparaître un prisme d’énergie explosive !
+
+EN: You sense a monster nearby.
+FR: Vous sentez un monstre à proximité.
+
+EN: Your mindless puppet stays behind to rot.
+FR: Votre marionnette sans esprit reste en arrière pour pourrir.
+
+EN: Your mindless puppet stays behind.
+FR: Votre marionnette sans esprit reste en arrière.
+
+EN: Your unholy channel expires.
+FR: Votre canal impie prend fin.
+
+EN: Your unholy channel is weakening.
+FR: Votre canal impie faiblit.
+
+EN: A wild whirl of ice shoots out from the thermic dynamo at you.
+FR: Un tourbillon de glace sauvage jaillit de la dynamo thermique vers vous.
+
+EN: Some rock shatters into small pieces.
+FR: De la roche vole en petits morceaux.
+
+EN: The roots erupt in riotous growth!
+FR: Les racines jaillissent en une croissance effrénée !
+
+EN: The tree burns like a torch!
+FR: L’arbre brûle comme une torche !
+
+EN: Found a gold piece.
+FR: Vous trouvez une pièce d’or.
+
+EN: Keep equipping yourself?
+FR: Continuer à vous équiper ?
+
+EN: Abilities
+FR: Capacités
+
+EN: (Press
+FR: (Appuyez sur
+
+EN: to maintain the ray.)
+FR: pour maintenir le rayon.)
+
+EN: Quiver which action? ([
+FR: Préparer quoi ? ([
+
+EN: ] all abilities [
+FR: ] capacités [
+
+EN: ] all spells [
+FR: ] sorts [
+
+EN: ] inventory [
+FR: ] inventaire [
+
+EN: ] focus mode:
+FR: ] mode focus :
+
+EN: ] to clear)
+FR: ] effacer)

@@ -9085,9 +9085,6 @@ FR: Un chœur assourdissant de cris assaille votre esprit !
 EN: A whirlwind of blades manifests around you!
 FR: Un tourbillon de lames se manifeste autour de vous !
 
-EN: A malevolent force fills the Vaults...
-FR: Une force maléfique emplit les Vaults…
-
 EN: As you read the scroll of fog, it dissolves into smoke.
 FR: Alors que vous lisez le parchemin de brouillard, il se dissout en fumée.
 
@@ -9525,9 +9522,6 @@ FR: Vous cognez {o1}.
 
 EN: You thump {A}!
 FR: Vous cognez {o1} !
-
-EN: A malevolent force fills the Orcish Mines...
-FR: Une force malveillante emplit les Orcish Mines...
 
 EN: Welcome to the Orcish Mines!
 FR: Bienvenue dans les Orcish Mines !
@@ -10371,9 +10365,6 @@ FR: Comp. Niv. > Nouv. Apt Comp. Niv. > Nouv. Apt
 
 EN: A forgotten god smites you!
 FR: Un dieu oublié vous foudroie !
-
-EN: A malevolent force fills the Lair of Beasts...
-FR: Une force malveillante emplit le Lair of Beasts...
 
 EN: {A} opens the large door.
 FR: {S1} ouvre la grande porte.

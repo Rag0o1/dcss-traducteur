@@ -107,7 +107,6 @@
         "A chorus of shrieks assaults your mind.": "Un chœur de cris assaille votre esprit.",
         "A deafening chorus of shrieks assaults your mind!": "Un chœur assourdissant de cris assaille votre esprit !",
         "A whirlwind of blades manifests around you!": "Un tourbillon de lames se manifeste autour de vous !",
-        "A malevolent force fills the Vaults...": "Une force maléfique emplit les Vaults…",
         "As you read the scroll of fog, it dissolves into smoke.": "Alors que vous lisez le parchemin de brouillard, il se dissout en fumée.",
         "Can't find anything matching that.": "Rien ne correspond à cela.",
         "Could not explore, unopened runed door.": "Exploration impossible : porte runique fermée.",

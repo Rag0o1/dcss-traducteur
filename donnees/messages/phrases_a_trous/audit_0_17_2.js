@@ -89,6 +89,7 @@
     R.push({ regex: /^You took it off (.+?) on level (\d+) of (the .+|Pandemonium)\.$/, translate: m => { const b = brTrad(m[3]); if (!b) return null;
         const a = /^[A-Z]/.test(m[1]) ? { o: m[1] } : AC(m[1]); if (!a) return null;
         return `Vous l’avez pris à ${/^(?:le|la|l’|les|un|une) /.test(a.o) ? a.o.replace(/^le /, "au ").replace(/^les /, "aux ") : a.o} au niveau ${m[2]} ${deBr(b)}.`; } });
+    R.push({ regex: /^A malevolent force fills (the .+|Pandemonium)\.\.\.$/, translate: m => { const b = brTrad(m[1]); return b ? `Une force malveillante emplit ${b}…` : null; } });
     R.push({ regex: /^Welcome to (the .+|Pandemonium)!$/, translate: m => { const b = brTrad(m[1]); return b ? `Bienvenue ${dansBr(b)} !` : null; } });
     R.push({ regex: /^building (the .+|Pandemonium)$/, translate: m => { const b = brTrad(m[1]); return b ? `construction ${deBr(b)}` : null; } });
 

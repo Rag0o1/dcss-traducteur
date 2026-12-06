@@ -1,5 +1,4 @@
-// Textes remontés par le relevé quotidien en mode spectateur (dossier « claude stockage\releves » sur le PC).
-// Chaque bloc porte la date du relevé.
+// Textes relevés en mode spectateur : textes exacts (catégorie « releves ») et règles.
 (() => {
     const R = [];
     const T1 = s => { const f = globalThis.DCSS_TRADUIRE_CHAINE; return f ? f(s) : s; };
@@ -10,7 +9,6 @@
     const de = t => t.replace(/^le /, "du ").replace(/^les /, "des ").replace(/^la /, "de la ").replace(/^l’/, "de l’").replace(/^(?!du |des |de )/, "de ");
     const majuscule = t => t.charAt(0).toUpperCase() + t.slice(1);
 
-    // --- Relevé du 04/12/2026 ---
     // Fin de description de monstre coupée par une couleur : « , poisoned, weak, 87% to hit) »
     const ETAT = { "wandering": "errant", "hasn't noticed you": "ne vous a pas remarqué", "not watching you": "ne vous regarde pas", "asleep": "endormi",
         "ally target": "cible alliée", "weak": "affaibli", "strong": "fort", "poisoned": "empoisonné", "very poisoned": "gravement empoisonné",
@@ -24,7 +22,8 @@
         return ETAT[e] || null; };
     X(/^, (.+)\)$/, m => { const e = m[1].split(", ").map(etat); return e.some(x => !x) ? null : `, ${e.join(", ")})`; });
 
-    const FIXES = {
+    globalThis.DCSS_TRADUCTIONS = globalThis.DCSS_TRADUCTIONS || {};
+    globalThis.DCSS_TRADUCTIONS.releves = {
         "A glowing mist starts to gather...": "Une brume lumineuse commence à se former…",
         "A tyrant's trap.": "Un piège de tyran.",
         "Restarting spell": "Reprise du sort",
@@ -38,20 +37,18 @@
         "Some rock shatters into small pieces.": "De la roche vole en petits morceaux.",
         "The roots erupt in riotous growth!": "Les racines jaillissent en une croissance effrénée !",
         "The tree burns like a torch!": "L’arbre brûle comme une torche !",
-        "A malevolent force fills the Dungeon...": "Une force malveillante emplit le Donjon…",
         "Found a gold piece.": "Vous trouvez une pièce d’or.",
         "Keep equipping yourself?": "Continuer à vous équiper ?",
         "Abilities": "Capacités",
         "(Press": "(Appuyez sur",
         "to maintain the ray.)": "pour maintenir le rayon.)",
-        "Quiver which action? ([": "Préparer quelle action ? ([",
-        "] all abilities [": "] toutes les capacités [",
-        "] all spells [": "] tous les sorts [",
+        "Quiver which action? ([": "Préparer quoi ? ([",
+        "] all abilities [": "] capacités [",
+        "] all spells [": "] sorts [",
         "] inventory [": "] inventaire [",
         "] focus mode:": "] mode focus :",
-        "] to clear)": "] pour effacer)",
+        "] to clear)": "] effacer)",
     };
-    X(/^.+$/, m => Object.prototype.hasOwnProperty.call(FIXES, m[0]) ? FIXES[m[0]] : null);
     X(/^An? (stone staircase|staircase) to the (.+)\.$/, m => { const r = T1(`There is a ${m[1]} to the ${m[2]} here.`).match(/^Il y a (.+) ici\.$/);
         return r ? majuscule(r[1]) + "." : null; });
     // Message répété : « … x3 »

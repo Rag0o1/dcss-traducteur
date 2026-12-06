@@ -11,12 +11,19 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
-## 0.35 — premier relevé automatique
+## 0.35.1 — corrections
 
-- Relevé du 04/12 (4 parties en spectateur, 0.35 et trunk) : nouveau fichier `phrases_a_trous/releves.js`. Fin de description de monstre coupée par une couleur (« , empoisonné, affaibli, 87 % de toucher) »), messages (brume lumineuse, prisme explosif, canal impie, ombres spectrales qui se dissipent, marionnette, racines, arbre en feu, « pelote d'épingles », chute dans un puits, rencontres avec description et armes dansantes), menu « préparer » (Utiliser / Évoquer / Capacité), objets liés par Ashenzari (« (porté, lié) »), aides de touches (toutes les capacités, inventaire, mode focus…), boîte de pierres de tremblement.
+- Textes exacts de `phrases_a_trous/releves.js` rangés dans le dictionnaire (catégorie `releves`) au lieu d'une règle qui testait chaque texte.
+- Aides de touches du menu « préparer » raccourcies (« ] capacités [ », « ] sorts [ », « ] effacer) », « Préparer quoi ? ([ »).
+- Description du Lair : les Shoals et les Slime Pits gardent leur nom anglais.
+- « A malevolent force fills … » : règle pour toutes les branches, nom du lieu en anglais (« emplit le Dungeon… »).
+
+## 0.35 — textes relevés en mode spectateur
+
+- Nouveau fichier `phrases_a_trous/releves.js`. Fin de description de monstre coupée par une couleur (« , empoisonné, affaibli, 87 % de toucher) »), messages (brume lumineuse, prisme explosif, canal impie, ombres spectrales qui se dissipent, marionnette, racines, arbre en feu, « pelote d'épingles », chute dans un puits, rencontres avec description et armes dansantes), menu « préparer » (Utiliser / Évoquer / Capacité), objets liés par Ashenzari (« (porté, lié) »), aides de touches (toutes les capacités, inventaire, mode focus…), boîte de pierres de tremblement.
 - Descriptions de monstres : états « chance d'affaiblir », fort, convoqué, frénétique et sauvage, légèrement drainé, extrêmement empoisonné ; découpe « brandissant X, portant Y et … » ; « avec en carquois des pierres ».
 - Moteur : pas d'élision devant « y » + voyelle (« le simulacre de yak »).
-- Le Snake Pit (masculin, comme décidé) ; chien et sentinelle de l'enfer en minuscule.
+- Le Snake Pit au masculin ; chien et sentinelle de l'enfer en minuscule.
 
 ## 0.34.2 — en-têtes de catégories des menus d'objets
 
