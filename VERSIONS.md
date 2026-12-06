@@ -11,6 +11,10 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.37 — paragraphes coupés des descriptions
+
+- Moteur : dans les fenêtres de description, le jeu coupe chaque paragraphe en lignes séparées par des sauts de ligne ; le paragraphe est maintenant reconstitué, traduit en entier puis recoupé à 80 colonnes. Les citations déjà traduites (`citations_dp.js`) et les descriptions connues s'affichent enfin en français au lieu de rester en anglais ligne par ligne.
+
 ## 0.36.1 — contrôle qualité
 
 - Nouvel outil `outils/verifier.py` (à lancer après `outils/exporter.js`) : cases à trous cohérentes, sigles anglais, apostrophes et guillemets typographiques, espace avant ! ? ;, nombres conservés, longueur des libellés.

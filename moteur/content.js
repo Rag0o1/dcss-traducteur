@@ -513,8 +513,29 @@ function traduirePhraseATouchesDans(parent, modeSpans) {
     return true;
 }
 
+// Fenêtres de description : le jeu coupe chaque paragraphe en lignes séparées par des <br> (fmt_body_txt de
+// WebTiles). Une ligne seule n'a pas de sens ; on traduit le paragraphe entier puis on le recoupe à 80 colonnes.
+function traduireParagrapheCoupe(noeud) {
+    const parent = noeud.parentElement;
+    if (!parent || parent.__dcssParagraphe || !parent.closest("pre")) return false;
+    let br = 0;
+    for (const n of parent.childNodes) {
+        if (n.nodeName === "BR") br++;
+        else if (n.nodeType !== Node.TEXT_NODE) return false;   // couleurs mélangées : on laisse le traitement ligne par ligne
+    }
+    if (!br) return false;
+    const en = [...parent.childNodes].map(n => n.nodeType === Node.TEXT_NODE ? n.nodeValue : " ").join("").replace(/\s+/g, " ").trim();   // <br> = espace
+    if (en.length < 20 || en.length > DCSS_MAX_TEXTE_SOURCE) return false;
+    const fr = traduireMemo(en);
+    if (typeof fr !== "string" || fr === en) return false;
+    parent.__dcssParagraphe = true;
+    parent.textContent = /\n/.test(fr) || typeof globalThis.DCSS_ENVELOPPER !== "function" ? fr : globalThis.DCSS_ENVELOPPER(fr);
+    return true;
+}
+
 function traduireNoeudTexte(noeud) {
     if (!noeud || noeud.nodeType !== Node.TEXT_NODE) return;
+    if (noeud.nextSibling && noeud.nextSibling.nodeName === "BR" && traduireParagrapheCoupe(noeud)) return;
     if (DCSS_PHRASES_TOUCHES.size || DCSS_PHRASES_CMD.length) traduirePhraseATouches(noeud);   // ne fait rien si la phrase n'est pas connue
     const original = noeud.nodeValue;
     if (typeof original !== "string") return;
