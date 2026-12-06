@@ -8,7 +8,9 @@ tout = json.load(open(os.path.join(racine, "export", "tout.json"), encoding="utf
 LIM = None if "--tout" in sys.argv else 15
 pb = collections.defaultdict(list)
 GRAMMAIRES = ("graffitis_et_couleurs", "titres", "noms_aleatoires")   # syntaxe {ms} @…@ : pas de contrôle de cases
-LIBELLES = ("lex_libelles", "libelles", "noms_capacites")             # textes d'interface courts : anglais + 2 max
+# Largeur réelle des colonnes du jeu : compétences 20 (skill-menu.cc NAME_SIZE), capacités 31 (ability.cc),
+# statuts de la barre latérale : anglais + 2.
+LARGEUR = {"lex_libelles": 20, "libelles": 20, "noms_capacites": 31}
 
 for cat, d in tout.items():
     for en, fr in d.items():
@@ -38,8 +40,8 @@ for cat, d in tout.items():
             if ne and ne != nf and not cat.startswith(("phrases_touches", "citations")) and not (set(ne) - set(nf) <= {"1"}):   # « 1 » s'écrit souvent « un »
                 pb["nombres différents"].append((cat, en, v))
             # Longueur des libellés d'interface.
-            if cat in LIBELLES and len(v) > len(en) + 2 and len(en) <= 20:
-                pb["libellé trop long (+2)"].append((cat, en, v))
+            if (cat in LARGEUR and len(v) > max(LARGEUR[cat], len(en) + 2)) or (cat == "statuts_lumieres" and len(v) > len(en) + 2):
+                pb["libellé trop long"].append((cat, en, v))
 
 total = sum(len(t) for t in tout.values())
 print(f"{total} textes contrôlés")
