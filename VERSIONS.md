@@ -15,6 +15,7 @@ Chaque version est décrite ci-dessous, la plus récente en premier.
 
 - Description du pacte de sang avec le Destroyer : « des soins doublés lors des mises à mort ».
 - Textes des capacités de Destruction infernale (déferlement, globe d’annihilation) : les variantes Gehenna, Cocytus, Tartarus et Dis sont traduites dans la base.
+- Sort de convocation du champion de Shining One : « l’Être Radieux » remplacé par « Shining One ».
 
 ## 0.37.3 — Shining One et descriptions corrigées
 
