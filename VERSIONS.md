@@ -11,6 +11,10 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.37.2 — statuts des monstres
+
+- 29 descriptions de statuts de monstres traduites (infobulle en examinant un monstre) : berserk, aveuglé, magnétisé, bouclier divin, Rimeblight, hypnotisé…
+
 ## 0.37.1 — descriptions des capacités
 
 - 89 paragraphes de descriptions de capacités traduits (menu « a », puis « ? ») : capacités divines, de métamorphose, d'espèces, d'Évocations… Les noms de sorts restent en anglais.
