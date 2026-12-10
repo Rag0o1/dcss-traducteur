@@ -80,7 +80,7 @@ EN: A lightweight penetrating spear, designed for throwing.
 FR: Une lance légère et perforante, conçue pour être lancée.
 
 EN: A long plaited strip of leather. Originally developed for use in disagreements with cattle, this simple weapon is now widely used to settle differences between all sorts of creatures.
-FR: Une longue lanière de cuir tressé. Développée à l’origine pour régler des désaccords avec le bétail, cette simple arme est aujourd’hui largement utilisé pour régler les différends entre toutes sortes de créatures.
+FR: Une longue lanière de cuir tressé. Développée à l’origine pour régler des désaccords avec le bétail, cette simple arme est aujourd’hui largement utilisée pour régler les différends entre toutes sortes de créatures.
 
 EN: A long pole with an enormous, cleaving blade on one end.
 FR: Une longue perche dotée à une extrémité d’une énorme lame fendante.

@@ -359,7 +359,7 @@ EN: This creature trails a ring of thunder clouds around itself.
 FR: Cette créature traîne autour d’elle un anneau de nuages d’orage.
 
 EN: This creature has contributed to the death of one of your apostles. Defeating all targets of orcish vengeance will significantly speed up the time it takes for Beogh to resurrect your apostles.
-FR: Cette créature a contribué à la mort d’un de vos apôtres. Vaincre toutes les cibles de la vengeance orque accélérera considérablement le temps nécessaire à Beogh pour ressusciter vos apôtres.
+FR: Cette créature a contribué à la mort d’un de vos apôtres. Vaincre toutes les cibles de la vengeance orque réduira considérablement le temps nécessaire à Beogh pour ressusciter vos apôtres.
 
 EN: Whenever you perform a ranged attack aimed at a different creature, a copy of the projectile will be teleported to this creature at the end of its flight.
 FR: Chaque fois que vous effectuez une attaque à distance visant une autre créature, une copie du projectile sera téléportée sur cette créature à la fin de son vol.
