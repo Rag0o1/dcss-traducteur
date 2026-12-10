@@ -114,7 +114,7 @@
     const DIEUX = "Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Qazlal|Ru|Sif Muna|Trog|Uskayaw|Vehumet|Wu Jian|Xom|Yredelemnul|Zin|[Tt]he Shining One";
     X(new RegExp("^(" + ESP + ") of (" + DIEUX + ")( [*.]{1,6}\\.?| Gold: \\d+)?$"), m => {
         const e = T1(m[1]);
-        return `${e} ${/^[AEIOUY]/.test(m[2]) ? "d’" : "de "}${m[2].replace(/^the Shining One$/, "l’Étincelant").replace(/^de l’/, "")}${m[3] ? m[3].replace(" Gold:", " Or :") : ""}`; });
+        return `${e} ${/^[AEIOUY]/.test(m[2]) ? "d’" : "de "}${m[2].replace(/^the Shining One$/, "Shining One").replace(/^de l’/, "")}${m[3] ? m[3].replace(" Gold:", " Or :") : ""}`; });
 
     // --- Relevé n° 2 (23/11) ---
     X(/^Your off-hand claw misses (.+)\.$/, m => { const t = traduit(m[1]); return t ? `Votre griffe secondaire rate ${t}.` : null; });

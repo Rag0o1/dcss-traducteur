@@ -262,7 +262,7 @@ d’un groupe d’adorateurs de Qazlal changeant le temps à l’intérieur
 d’un groupe d’adorateurs d’Elyvilon s’entraînant à soigner les autres
 d’un groupe d’adorateurs d’Ashenzari s’entraînant à scruter les choses
 d’un groupe d’adorateurs de Ru méprisant leur corps et discutant de sacrifices
-d’un groupe d’adorateurs du Shining One [discutant du|s’opposant au] mal dans le monde
+d’un groupe d’adorateurs de Shining One [discutant du|s’opposant au] mal dans le monde
 d’un groupe d’[adorateurs de Lugonu|acolytes fous de Lugonu] discutant de leurs expériences dans l’Abyss
 d’un groupe d’orcs faisant la promotion de la parole de Beogh
 == _graffiti_obscenities_
@@ -352,7 +352,7 @@ acclamant Qazlal et expliquant que les éléments peuvent travailler pour vous
 promouvant Elyvilon et expliquant qu’apporter la paix au monde est essentiel
 admirant Ashenzari et expliquant que les malédictions et les entraves sont des bénédictions quand elles mènent au savoir
 rendant hommage à Ru et expliquant que toute la réalité n’est pas ce que vous croyez
-couvrant d’éloges le Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde
+couvrant d’éloges Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde
 flattant Lugonu et expliquant que Lugonu et les forces de l’Abyss régneront bientôt sur tout
 glorifiant un dieu inconnu
 ne se contentant pas de saluer mais glorifiant @_graffiti_hailed_god_@

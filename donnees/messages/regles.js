@@ -318,7 +318,7 @@
     // ------------------------------------------------------------------
     // Dieux : phrases construites par le jeu avec le nom du dieu
     // ------------------------------------------------------------------
-    const dieu = n => (/^the shining one$/i.test(n) ? "L’Étincelant" : n);
+    const dieu = n => (/^the shining one$/i.test(n) ? "Shining One" : n);
     const deDieu = n => { const d = dieu(n); return (/^[AEIOUÉ]/.test(d) ? "d’" : "de ") + d; };
 
     const liste = items => (items.length > 1 ? items.slice(0, -1).join(", ") + " et " + items[items.length - 1] : items[0]);
@@ -418,7 +418,7 @@
         R(new RegExp(`^(${DIEUX})(?:'s|’s|') powers are not affected by the Invocations skill\\.$`),
             m => `Les pouvoirs ${deDieu(m[1])} ne dépendent pas de la compétence Invocations.`),
         R(new RegExp(`^(${DIEUX}) (?:(strongly|especially) )?(likes|dislikes) it when (you .+)\\.$`), aimeDieu),
-        R(/^- [Tt]he Shining One$/, () => "- L’Étincelant"),
+        R(/^- [Tt]he Shining One$/, () => "- Shining One"),
 
         // Coûts de pouvoirs, entrées de menu, journal
         R(/^\((.+)\)$/, couts),

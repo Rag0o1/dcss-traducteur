@@ -23,7 +23,7 @@
         "forms a fragment of your life essence into the memory of your ancestor, {X}!": "{x1} façonne un fragment de votre essence vitale en souvenir de votre ancêtre, {x2} !"
     };
     for (const k in VERBE) T["{X} " + k] = VERBE[k];
-    T["The Shining One seems mollified."] = "L’Étincelant semble apaisé.";
+    T["The Shining One seems mollified."] = "Shining One semble apaisé.";
 
     // --- Pouvoirs : « You can now <pouvoir>. » / « You can no longer <pouvoir>. » / « You can <pouvoir>. » ---
     const POUVOIRS = {
@@ -32,7 +32,7 @@
         "call upon Zin to imprison the lawless": "invoquer Zin pour emprisonner les hors-la-loi",
         "call upon Zin to create a sanctuary": "invoquer Zin pour créer un sanctuaire",
         "donate money to Zin": "faire un don d’argent à Zin",
-        "call upon the Shining One for a divine shield": "invoquer l’Étincelant pour obtenir un bouclier divin",
+        "call upon the Shining One for a divine shield": "invoquer Shining One pour obtenir un bouclier divin",
         "channel blasts of cleansing flame": "canaliser des déferlantes de flamme purificatrice",
         "summon a divine warrior": "invoquer un guerrier divin",
         "bring forth the wretched and dying": "faire surgir les misérables et les mourants",
@@ -130,11 +130,11 @@
         "You can now gain power from killing the unholy and evil.": "Vous pouvez désormais gagner de la puissance en tuant les impies et les maléfiques.",
         "You can no longer gain power from killing the unholy and evil.": "Vous ne pouvez plus gagner de puissance en tuant les impies et les maléfiques.",
 
-        "The Shining One may bless your followers whenever you slay foes.": "L’Étincelant peut bénir vos disciples chaque fois que vous terrassez des ennemis.",
-        "The Shining One will no longer blesses your followers when you slay foes.": "L’Étincelant ne bénira plus vos disciples quand vous terrassez des ennemis.",
+        "The Shining One may bless your followers whenever you slay foes.": "Shining One peut bénir vos disciples chaque fois que vous terrassez des ennemis.",
+        "The Shining One will no longer blesses your followers when you slay foes.": "Shining One ne bénira plus vos disciples quand vous terrassez des ennemis.",
 
-        "The Shining One will bless your weapon with holy wrath... once.": "L’Étincelant bénira votre arme d’une colère sacrée... une seule fois.",
-        "The Shining One is no longer ready to bless your weapon.": "L’Étincelant n’est plus prêt à bénir votre arme.",
+        "The Shining One will bless your weapon with holy wrath... once.": "Shining One bénira votre arme d’une colère sacrée... une seule fois.",
+        "The Shining One is no longer ready to bless your weapon.": "Shining One n’est plus prêt à bénir votre arme.",
         "Kikubaaqudgha is now protecting you from necromantic miscasts and death curses.": "Kikubaaqudgha vous protège désormais des ratés de nécromancie et des malédictions de mort.",
         "Kikubaaqudgha will no longer protect you from necromantic miscasts or death curses.": "Kikubaaqudgha ne vous protégera plus des ratés de nécromancie ni des malédictions de mort.",
         "Kikubaaqudgha protects you from necromantic miscasts and death curses.": "Kikubaaqudgha vous protège des ratés de nécromancie et des malédictions de mort.",

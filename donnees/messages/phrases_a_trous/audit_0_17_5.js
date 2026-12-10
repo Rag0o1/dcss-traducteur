@@ -83,7 +83,7 @@
         "Drowned by": "Noyé par", "Disjoined by": "Désarticulé par" };
     const MORT_SEUL = { "Collapsed under their own weight": "Écroulé sous son propre poids", "Slipped on a banana peel": "A glissé sur une peau de banane", "Escaped with the Orb": "S’est échappé avec l’Orbe",
         "Quit the game": "A quitté la partie", "Entered wizard mode": "Est entré en mode magicien", "Entered explore mode": "Est entré en mode exploration", "Starved to death": "Mort de faim",
-        "Frozen to death": "Gelé à mort", "Killed by wild magic": "Tué par la magie sauvage", "Rotted away": "Pourri sur pied", "Smitten by the Shining One": "Foudroyé par l’Étincelant",
+        "Frozen to death": "Gelé à mort", "Killed by wild magic": "Tué par la magie sauvage", "Rotted away": "Pourri sur pied", "Smitten by the Shining One": "Foudroyé par Shining One",
         "Smitten by Beogh": "Foudroyé par Beogh", "Turned to stone": "Changé en pierre", "Died": "Mort", "Fell down a flight of stairs": "Tombé dans un escalier", "Fell down through a gate": "Tombé à travers une porte",
         "Asphyxiated": "Asphyxié", "Burnt to a crisp": "Réduit en cendres", "Drowned": "Noyé", "Drained of all life": "Vidé de toute vie", "Forgot to breathe": "A oublié de respirer",
         "Forgot to exist": "A oublié d’exister", "Got out of the dungeon": "Sorti du donjon", "Got out of the dungeon alive": "Sorti vivant du donjon", "Safely got out of the dungeon": "Sorti du donjon sain et sauf",

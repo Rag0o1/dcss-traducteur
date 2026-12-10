@@ -125,7 +125,7 @@
                 const T = globalThis.DCSS_TRADUIRE_CHAINE;
                 let g2 = g;
                 if (/^your /i.test(g)) g2 = "the " + g.slice(5);        // « your dagger » : on traduit « the dagger » puis on remet « votre »
-                if (/^the shining one$/i.test(g)) { info.push({ x: "L’Étincelant", d: "de l’Étincelant" }); continue; }
+                if (/^the shining one$/i.test(g)) { info.push({ x: "Shining One", d: "de Shining One" }); continue; }
                 let f = T ? T(g2) : g2;
                 if (g2 !== g && f !== g2) {
                     f = f.replace(/^(?:le |la |l’|un |une )/, "votre ").replace(/^(?:les |des )/, "vos ");

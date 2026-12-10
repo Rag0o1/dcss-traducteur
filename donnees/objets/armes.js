@@ -6,8 +6,8 @@
 // =====================================================================
 globalThis.DCSS_TRADUCTIONS = globalThis.DCSS_TRADUCTIONS || {};
 globalThis.DCSS_TRADUCTIONS.lex_armes = {
-"A blessed trident moulded by cleansing flame, with three points symbolising the combined might of the three holy gods. It is a favoured weapon of the Shining One's servants.": "Un trident béni, façonné par une flamme purificatrice, dont les trois pointes symbolisent la puissance combinée des trois dieux saints. C’est une arme de prédilection des serviteurs de L’Étincelant.",
-"A blessed weapon, woven by the saints in Heaven and hated by the unholy. It is a favoured weapon of the Shining One's servants.": "Une arme bénie, tissée par les saints du Paradis et haïe des impies. C’est une arme de prédilection des serviteurs de L’Étincelant.",
+"A blessed trident moulded by cleansing flame, with three points symbolising the combined might of the three holy gods. It is a favoured weapon of the Shining One's servants.": "Un trident béni, façonné par une flamme purificatrice, dont les trois pointes symbolisent la puissance combinée des trois dieux saints. C’est une arme de prédilection des serviteurs de Shining One.",
+"A blessed weapon, woven by the saints in Heaven and hated by the unholy. It is a favoured weapon of the Shining One's servants.": "Une arme bénie, tissée par les saints du Paradis et haïe des impies. C’est une arme de prédilection des serviteurs de Shining One.",
 "A blunt striking weapon, essentially equivalent to a mace.": "Une arme contondante, essentiellement équivalente à une masse.",
 "A cloth cloak.": "Une cape de tissu.",
 "A cloth hat.": "Un chapeau de tissu.",
@@ -51,7 +51,7 @@ globalThis.DCSS_TRADUCTIONS.lex_armes = {
 "A pole with a large, heavy blade on one end.": "Une perche dotée à une extrémité d’une grande et lourde lame.",
 "A polearm consisting of an axe blade topped with a spike, mounted on a long shaft.": "Une arme d’hast composée d’une lame de hache surmontée d’une pointe, montée sur un long manche.",
 "A recurved bow, crudely crafted from troll-bone and warg hair. The cave orcs' use of archery, so unlike their surface-dwelling ancestors, shows the influence of their elvish allies.": "Un arc recourbé, grossièrement fabriqué avec des os de troll et des poils de warg. L’usage du tir à l’arc par les orcs des cavernes, si différent de leurs ancêtres de la surface, montre l’influence de leurs alliés elfes.",
-"A sacred blade from the forges of Heaven, inhabited by a good spirit. It is a favoured weapon of the Shining One's servants.": "Une lame sacrée sortie des forges du Paradis, habitée par un bon esprit. C’est une arme de prédilection des serviteurs de L’Étincelant.",
+"A sacred blade from the forges of Heaven, inhabited by a good spirit. It is a favoured weapon of the Shining One's servants.": "Une lame sacrée sortie des forges du Paradis, habitée par un bon esprit. C’est une arme de prédilection des serviteurs de Shining One.",
 "A short club with a metal head.": "Un gourdin court à la tête de métal.",
 "A slender, sharply pointed sword, with an uncommonly elegant design.": "Une épée fine et très pointue, au dessin d’une élégance peu commune.",
 "A small chunk of dense but otherwise unremarkable natural mineral. It can be thrown to cause minor damage.": "Un petit morceau de minéral naturel dense mais sans particularité. On peut le lancer pour causer de légers dégâts.",

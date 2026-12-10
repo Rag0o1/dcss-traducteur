@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.37.3 — Shining One et descriptions corrigées
+
+- Le dieu s’appelle désormais « Shining One » partout, sans article, comme les autres dieux : « serviteurs de Shining One », « Shining One vous bénit » (44 textes, menus, autels et barre latérale compris).
+- 5 descriptions corrigées : géant du feu, hippogriffe, œuf de lézard, Robin (« à la recherche de l’Orbe légendaire »), Pacifier (« Les créatures sans esprit et les créatures non vivantes… »).
+
 ## 0.37.2 — statuts des monstres
 
 - 29 descriptions de statuts de monstres traduites (infobulle en examinant un monstre) : berserk, aveuglé, magnétisé, bouclier divin, Rimeblight, hypnotisé…

@@ -986,7 +986,7 @@ globalThis.DCSS_GRAFFITIS_REGLES = {
 ],
 [
 "of a group of worshippers of the Shining One [discussing|opposing] evil in the world",
-"d’un groupe d’adorateurs du Shining One [discutant du|s’opposant au] mal dans le monde"
+"d’un groupe d’adorateurs de Shining One [discutant du|s’opposant au] mal dans le monde"
 ],
 [
 "of a group of [Lugonu worshippers|mad acolytes of Lugonu] discussing their experiences in the Abyss",
@@ -1322,7 +1322,7 @@ globalThis.DCSS_GRAFFITIS_REGLES = {
 ],
 [
 "giving adulation to the Shining One and talking about how honourably removing evil from the world is essential",
-"couvrant d’éloges le Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde"
+"couvrant d’éloges Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde"
 ],
 [
 "flattering Lugonu and talking about how Lugonu and the forces of the Abyss will soon rule over all",
