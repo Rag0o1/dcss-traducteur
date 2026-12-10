@@ -683,7 +683,7 @@ EN: [_graffiti_mass_meeting_religious_] of a group of Ru worshippers despising t
 FR: d’un groupe d’adorateurs de Ru méprisant leur corps et discutant de sacrifices
 
 EN: [_graffiti_mass_meeting_religious_] of a group of worshippers of the Shining One [discussing|opposing] evil in the world
-FR: d’un groupe d’adorateurs du Shining One [discutant du|s’opposant au] mal dans le monde
+FR: d’un groupe d’adorateurs de Shining One [discutant du|s’opposant au] mal dans le monde
 
 EN: [_graffiti_mass_meeting_religious_] of a group of [Lugonu worshippers|mad acolytes of Lugonu] discussing their experiences in the Abyss
 FR: d’un groupe d’[adorateurs de Lugonu|acolytes fous de Lugonu] discutant de leurs expériences dans l’Abyss
@@ -917,7 +917,7 @@ EN: [_graffiti_religion_not_non-orc_or_orc_] paying homage to Ru and talking abo
 FR: rendant hommage à Ru et expliquant que toute la réalité n’est pas ce que vous croyez
 
 EN: [_graffiti_religion_not_non-orc_or_orc_] giving adulation to the Shining One and talking about how honourably removing evil from the world is essential
-FR: couvrant d’éloges le Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde
+FR: couvrant d’éloges Shining One et expliquant qu’il est essentiel de purger honorablement le mal du monde
 
 EN: [_graffiti_religion_not_non-orc_or_orc_] flattering Lugonu and talking about how Lugonu and the forces of the Abyss will soon rule over all
 FR: flattant Lugonu et expliquant que Lugonu et les forces de l’Abyss régneront bientôt sur tout

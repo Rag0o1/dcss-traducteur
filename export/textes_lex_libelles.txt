@@ -620,7 +620,7 @@ EN: The rangers
 FR: Les Rôdeurs
 
 EN: The shining one
-FR: L’Étincelant
+FR: Shining One
 
 EN: The storm
 FR: La Tempête
@@ -812,7 +812,7 @@ EN: magenta
 FR: magenta
 
 EN: the Shining One
-FR: L’Étincelant
+FR: Shining One
 
 EN: the Wu Jian Council
 FR: le Conseil Wu Jian

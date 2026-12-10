@@ -7190,7 +7190,7 @@ EN: {X} forms a fragment of your life essence into the memory of your ancestor, 
 FR: {x1} façonne un fragment de votre essence vitale en souvenir de votre ancêtre, {x2} !
 
 EN: The Shining One seems mollified.
-FR: L’Étincelant semble apaisé.
+FR: Shining One semble apaisé.
 
 EN: You can now recite Zin's Axioms of Law.
 FR: Vous pouvez désormais réciter les Axiomes de la Loi de Zin.
@@ -7253,16 +7253,16 @@ EN: You can donate money to Zin.
 FR: Vous pouvez faire un don d’argent à Zin.
 
 EN: You can now call upon the Shining One for a divine shield.
-FR: Vous pouvez désormais invoquer l’Étincelant pour obtenir un bouclier divin.
+FR: Vous pouvez désormais invoquer Shining One pour obtenir un bouclier divin.
 
 EN: You may now call upon the Shining One for a divine shield.
-FR: Vous pouvez désormais invoquer l’Étincelant pour obtenir un bouclier divin.
+FR: Vous pouvez désormais invoquer Shining One pour obtenir un bouclier divin.
 
 EN: You can no longer call upon the Shining One for a divine shield.
-FR: Vous ne pouvez plus invoquer l’Étincelant pour obtenir un bouclier divin.
+FR: Vous ne pouvez plus invoquer Shining One pour obtenir un bouclier divin.
 
 EN: You can call upon the Shining One for a divine shield.
-FR: Vous pouvez invoquer l’Étincelant pour obtenir un bouclier divin.
+FR: Vous pouvez invoquer Shining One pour obtenir un bouclier divin.
 
 EN: You can now channel blasts of cleansing flame.
 FR: Vous pouvez désormais canaliser des déferlantes de flamme purificatrice.
@@ -8243,16 +8243,16 @@ EN: You can no longer gain power from killing the unholy and evil.
 FR: Vous ne pouvez plus gagner de puissance en tuant les impies et les maléfiques.
 
 EN: The Shining One may bless your followers whenever you slay foes.
-FR: L’Étincelant peut bénir vos disciples chaque fois que vous terrassez des ennemis.
+FR: Shining One peut bénir vos disciples chaque fois que vous terrassez des ennemis.
 
 EN: The Shining One will no longer blesses your followers when you slay foes.
-FR: L’Étincelant ne bénira plus vos disciples quand vous terrassez des ennemis.
+FR: Shining One ne bénira plus vos disciples quand vous terrassez des ennemis.
 
 EN: The Shining One will bless your weapon with holy wrath... once.
-FR: L’Étincelant bénira votre arme d’une colère sacrée... une seule fois.
+FR: Shining One bénira votre arme d’une colère sacrée... une seule fois.
 
 EN: The Shining One is no longer ready to bless your weapon.
-FR: L’Étincelant n’est plus prêt à bénir votre arme.
+FR: Shining One n’est plus prêt à bénir votre arme.
 
 EN: Kikubaaqudgha is now protecting you from necromantic miscasts and death curses.
 FR: Kikubaaqudgha vous protège désormais des ratés de nécromancie et des malédictions de mort.

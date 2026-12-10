@@ -92,7 +92,7 @@ EN: It has an increased chance to perform stab attacks against vulnerable target
 FR: Elle a plus de chances d’effectuer des attaques furtives contre les cibles vulnérables, et augmente temporairement l’EV et les dégâts bonus de son porteur à chaque fois.
 
 EN: It has been blessed by the Shining One, dealing an additional three-quarters of any damage that pierces undead and demons' armour. Undead and demons cannot use this.
-FR: Elle a été bénie par L’Étincelant, infligeant trois quarts supplémentaires des dégâts qui traversent l’armure des morts-vivants et des démons. Les morts-vivants et les démons ne peuvent pas l’utiliser.
+FR: Elle a été bénie par Shining One, infligeant trois quarts supplémentaires des dégâts qui traversent l’armure des morts-vivants et des démons. Les morts-vivants et les démons ne peuvent pas l’utiliser.
 
 EN: It has been infused with foul flame, dealing an additional three-quarters damage to holy beings, an additional one-quarter damage to undead and demons, and an additional half damage to all others, so long as it pierces armour. Holy beings and good god worshippers cannot use this.
 FR: Elle est imprégnée de flamme impie, infligeant trois quarts de dégâts supplémentaires aux êtres sacrés, un quart supplémentaire aux morts-vivants et aux démons, et la moitié supplémentaire à tous les autres, tant qu’elle traverse l’armure. Les êtres sacrés et les fidèles des bons dieux ne peuvent pas l’utiliser.

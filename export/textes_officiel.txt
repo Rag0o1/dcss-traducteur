@@ -29,7 +29,7 @@ EN: A blade somehow crafted from pure electricity. It arcs wildly between the wi
 FR: Une lame fabriquée on ne sait comment à partir d’électricité pure. Elle fait jaillir des arcs sauvages entre le porteur et ses ennemis lorsqu’elle frappe.
 
 EN: A blasphemous being that was once an angel of the Shining One. It now stands as unliving proof that not even the holiest of beings are beyond Yredelemnul's grasp.
-FR: Cet être blasphémateur fut autrefois un ange de L’Étincelant. Maintenant il n’est qu’une preuve dépourvue de vie que même l’être le plus sacré n’est pas hors de la portée de Yredelemnul.
+FR: Cet être blasphémateur fut autrefois un ange de Shining One. Maintenant il n’est qu’une preuve dépourvue de vie que même l’être le plus sacré n’est pas hors de la portée de Yredelemnul.
 
 EN: A bloated form covered in oozing sores and exhaling clouds of lethal poison.
 FR: Une forme boursoufflée, couverte de plaies suppurantes et expirant un poison mortel.
@@ -164,7 +164,7 @@ EN: A divine agent of Zin. It is a towering winged figure with an aura of brilli
 FR: Un agent divin de Zin, il a une imposante figure ailée avec une aura de lumière blanche et brillante. Le visage de cet ange, cependant, est marquée par sa mauvaise humeur, comme si son zèle contre les vices réels ou supposés éclipse sa bonté.
 
 EN: A divine warrior of the Shining One. It is a towering winged figure of unnatural beauty surrounded by an aura of brilliant white light.
-FR: Un guerrier divin de L’Étincelant. C’est une imposante figure ailée d’une beauté surnaturelle, entourée d’une aura de lumière blanche et brillante.
+FR: Un guerrier divin de Shining One. C’est une imposante figure ailée d’une beauté surnaturelle, entourée d’une aura de lumière blanche et brillante.
 
 EN: A door sealed tightly by arcane runes. It refuses to open for any creature not recognised by its magic.
 FR: Une porte fermée hermétiquement par des arcanes runiques. Elle refuse de s’ouvrir à toute créature que sa magie ne reconnait pas.
@@ -959,7 +959,7 @@ EN: A swift sphere of coruscating electrical energy. It will explode at the slig
 FR: Une sphère rapide d’énergie électrique coruscante. Elle explose à la moindre perturbation.
 
 EN: A sword made of one huge piece of crystal. Legend says it was the Shining One's gift to a worshipper. This blade is notorious for inducing bloodthirsty rage in both the wielder and all of their followers.
-FR: Une épée taillée dans un seul énorme bloc de cristal. La légende raconte qu’elle aurait été un cadeau accordé par L’Étincelant à un de ses fidèles. Cette lame est connue pour insuffler une rage meurtrière à son porteur ainsi qu’à tous ses suivants.
+FR: Une épée taillée dans un seul énorme bloc de cristal. La légende raconte qu’elle aurait été un cadeau accordé par Shining One à un de ses fidèles. Cette lame est connue pour insuffler une rage meurtrière à son porteur ainsi qu’à tous ses suivants.
 
 EN: A taller and better-equipped relative of goblins, and ally of orcs. It is somewhat doglike in appearance.
 FR: Un parent des gobelins et allié des orcs, plus grand et mieux équipé, à l’aspect un peu canin.
@@ -986,7 +986,7 @@ EN: A towering monolith constructed and possessed by demonic forces. A thousand 
 FR: Un monolithe imposant construit et possédé par des forces démoniaques. Mille yeux luisent au travers des fentes de son armure à pointes déchiquetée.
 
 EN: A towering winged figure radiating an aura of brilliant golden light. It is a divine agent of the Shining One.
-FR: Une imposante figure ailée irradiant une aura de lumière dorée éclatante. C’est un agent divin de L’Étincelant.
+FR: Une imposante figure ailée irradiant une aura de lumière dorée éclatante. C’est un agent divin de Shining One.
 
 EN: A towering, muscular figure, capable of safeguarding its allies by selflessly accepting a portion of the injuries inflicted upon them.
 FR: Une grande silhouette musclée, capable de protéger ses alliés en acceptant généreusement une partie des blessures qui leur sont infligées.
@@ -1166,7 +1166,7 @@ EN: An altar to Zin the Law-Giver, made from silver as pristine as Zin's followe
 FR: Un autel de Zin le Donneur-de-Lois, fait d’argent aussi pur que les fidèles de Zin doivent être. Il pulse doucement.
 
 EN: An altar to the Shining One, made from the purest gold and almost blinding in its radiance.
-FR: Un autel de L’Étincelant, fait de l’or le plus pur, d’une brillance presque aveuglante.
+FR: Un autel de Shining One, fait de l’or le plus pur, d’une brillance presque aveuglante.
 
 EN: An altar, ablaze in the lights of Iskenderun and promising great destructive powers to those who would follow Vehumet.
 FR: Un autel, illuminé des lumières d’Iskenderun et promettant un grand pouvoir destructeur à tous ceux qui voudraient suivre Vehumet.
@@ -1721,7 +1721,7 @@ EN: Earth Magic contains spells able to deal large amounts of direct physical da
 FR: La Magie de la Terre contient des sorts capables d’infliger de grandes quantités de dégâts physiques directs, auxquels on ne peut résister comme pour les dégâts de feu, de froid ou d’électricité. Elle est aussi liée à l’Alchimie, avec des sorts pour liquéfier la terre autour de vous ou transformer vos ennemis en pierre. Être compétent en Magie de la Terre augmente le taux de réussite et la puissance des sorts de cette école. De nombreux sorts appartiennent à une combinaison de plusieurs écoles ; dans ce cas, la réussite du lancement et la puissance dépendront de la compétence moyenne dans ces écoles.
 
 EN: Elyvilon the Healer welcomes all kind souls prepared to help others. Those individuals can expect to gain powerful healing abilities, by which they can avoid bloodshed. Elyvilon appreciates exploration of the dungeon. Elyvilon's followers can convert to the Shining One or Zin while keeping some piety.
-FR: Elyvilon le Guérisseur accueille toutes les bonnes âmes prêtes à aider les autres. Ces individus peuvent s’attendre à obtenir de puissantes capacités de guérison, grâce auxquelles ils peuvent éviter les bains de sang. Elyvilon apprécie l’exploration du donjon. Les fidèles d’Elyvilon peuvent se convertir à L’Étincelant ou à Zin tout en conservant une partie de leur piété.
+FR: Elyvilon le Guérisseur accueille toutes les bonnes âmes prêtes à aider les autres. Ces individus peuvent s’attendre à obtenir de puissantes capacités de guérison, grâce auxquelles ils peuvent éviter les bains de sang. Elyvilon apprécie l’exploration du donjon. Les fidèles d’Elyvilon peuvent se convertir à Shining One ou à Zin tout en conservant une partie de leur piété.
 
 EN: Enchanters know a variety of Hexes that can incapacitate their foes, and are equipped with an enchanted dagger and potions of invisibility.
 FR: Les Enchanteurs connaissent divers Maléfices capables de neutraliser leurs ennemis, et sont équipés d’une dague enchantée et de potions d’invisibilité.
@@ -1826,10 +1826,10 @@ EN: Followers of Yredelemnul carry the Black Torch, allowing them to gather soul
 FR: Les fidèles de Yredelemnul portent la Torche noire, qui leur permet de recueillir des âmes et de s’envelopper de ténèbres. Ils peuvent relever les ennemis morts à la lumière de la torche en serviteurs sans esprit, lancer la lumière de la torche pour consumer les vivants et renforcer les morts, et lier les âmes les plus remarquables pour qu’elles combattent pour eux dans la mort avec toutes les capacités qu’elles avaient de leur vivant. Les adorateurs particulièrement dévoués peuvent même invoquer l’étreinte inéluctable des Déchus, immobilisant leurs ennemis sans recours tandis que la vie même leur est aspirée. Yredelemnul enverra aussi des serviteurs morts-vivants aider ses fidèles au début de chaque nouvelle conquête.
 
 EN: Followers of the Shining One are bound to the code of the honourable warrior, soldiers in their god's eternal crusade against evil. For forsaking dark magic and underhanded tactics, the Shining One rewards them and their allies with the power they need to slay demons and the undead. Especially devout warriors can even call upon angels in times of need. The Shining One's followers can convert to Elyvilon or Zin while keeping some piety.
-FR: Les fidèles de L’Étincelant sont liés au code du guerrier honorable, soldats de la croisade éternelle de leur dieu contre le mal. Pour avoir renoncé à la magie noire et aux méthodes déloyales, L’Étincelant les récompense, eux et leurs alliés, du pouvoir nécessaire pour terrasser les démons et les morts-vivants. Les guerriers particulièrement dévoués peuvent même appeler des anges en cas de besoin. Les fidèles de L’Étincelant peuvent se convertir à Elyvilon ou à Zin tout en conservant une partie de leur piété.
+FR: Les fidèles de Shining One sont liés au code du guerrier honorable, soldats de la croisade éternelle de leur dieu contre le mal. Pour avoir renoncé à la magie noire et aux méthodes déloyales, Shining One les récompense, eux et leurs alliés, du pouvoir nécessaire pour terrasser les démons et les morts-vivants. Les guerriers particulièrement dévoués peuvent même appeler des anges en cas de besoin. Les fidèles de Shining One peuvent se convertir à Elyvilon ou à Zin tout en conservant une partie de leur piété.
 
 EN: Followers of the Shining One are surrounded by a halo that reveals their enemies to them. Followers will gain power by killing evil beings, and with growing piety their life force will be protected. Followers will gain use of a divine shield to protect them in battle. Later, they can channel blasts of cleansing flame that are particularly damaging to unholy beings, and can call upon powerful divine beings as temporary allies. Highly pious followers may request the Shining One's blessing upon a weapon. The Shining One will sometimes grant fervor and protection to any allies a follower leads in the righteous crusade and even occasionally intervene directly to save a follower's life.
-FR: Les fidèles de L’Étincelant sont entourés d’un halo qui leur révèle leurs ennemis. Ils gagnent du pouvoir en tuant des êtres maléfiques et, avec une piété grandissante, leur force vitale est protégée. Ils pourront utiliser un bouclier divin pour se protéger au combat. Plus tard, ils pourront canaliser des explosions de flammes purificatrices, particulièrement dévastatrices pour les êtres impies, et appeler de puissants êtres divins comme alliés temporaires. Les fidèles très pieux peuvent demander la bénédiction de L’Étincelant sur une arme. L’Étincelant accordera parfois ferveur et protection aux alliés que mène un fidèle dans la croisade juste, et interviendra même occasionnellement en personne pour lui sauver la vie.
+FR: Les fidèles de Shining One sont entourés d’un halo qui leur révèle leurs ennemis. Ils gagnent du pouvoir en tuant des êtres maléfiques et, avec une piété grandissante, leur force vitale est protégée. Ils pourront utiliser un bouclier divin pour se protéger au combat. Plus tard, ils pourront canaliser des explosions de flammes purificatrices, particulièrement dévastatrices pour les êtres impies, et appeler de puissants êtres divins comme alliés temporaires. Les fidèles très pieux peuvent demander la bénédiction de Shining One sur une arme. Shining One accordera parfois ferveur et protection aux alliés que mène un fidèle dans la croisade juste, et interviendra même occasionnellement en personne pour lui sauver la vie.
 
 EN: For some time after casting this, living creatures killed by the caster will rise as zombies. The chance of reanimating a monster and the duration of the effect increase with spell power. Re-casting this spell will return zombies to dust, as will leaving the floor.
 FR: Pendant un certain temps après ce sort, les créatures vivantes tuées par le lanceur se relèveront en zombies. La probabilité de réanimer un monstre et la durée de l’effet augmentent avec la puissance du sort. Relancer ce sort réduira les zombies en poussière, tout comme quitter l’étage.
@@ -2219,7 +2219,7 @@ EN: Summons a many-headed hydra to fight alongside the caster for a short time. 
 FR: Convoque une hydre à plusieurs têtes pour combattre aux côtés du lanceur pendant une courte période. La puissance du sort détermine le nombre de têtes.
 
 EN: Summons a powerful warrior against evil, either an angel or a daeva. The duration of their assistance is increased by Invocations skill, and glory in battle may lead the Shining One to bless them with an even longer stay.
-FR: Convoque un puissant guerrier contre le mal, ange ou déva. La durée de son assistance est accrue par la compétence Invocations, et la gloire au combat peut amener l’Étincelant à le bénir d’un séjour encore plus long.
+FR: Convoque un puissant guerrier contre le mal, ange ou déva. La durée de son assistance est accrue par la compétence Invocations, et la gloire au combat peut amener Shining One à le bénir d’un séjour encore plus long.
 
 EN: Summons a rat, bat, or quokka to the caster's aid. Spell power increases the chance of summoning a quokka.
 FR: Convoque un rat, une chauve-souris ou un quokka pour aider le lanceur. La puissance du sort augmente les chances de convoquer un quokka.
@@ -2486,7 +2486,7 @@ EN: Zin grants followers the ability to preach to the unenlightened masses, and 
 FR: Zin accorde à ses fidèles la capacité de prêcher aux masses non éclairées, et des pouvoirs pour revitaliser leur corps, les protégeant de diverses afflictions. Plus tard, les fidèles gagnent la capacité d’emprisonner temporairement leurs ennemis. Les fidèles peuvent finalement trouver une sécurité temporaire dans un refuge divin. À mesure que leur piété grandit, les fidèles sont protégés des mutations et des Hells, et Zin peut même occasionnellement intervenir directement pour sauver la vie d’un fidèle.
 
 EN: Zin is a god of discipline. Followers must remain pure of body and soul, refraining from dark magic and chaotic acts. They must also tithe a fraction of all gold gained, preferably followed by donations of more. In exchange, worshippers may invoke Zin's wrath upon sinners, and eventually gain various divine protections. Zin's followers can convert to Elyvilon or the Shining One while keeping some piety.
-FR: Zin est un dieu de discipline. Ses fidèles doivent rester purs de corps et d’âme, s’abstenant de magie noire et d’actes chaotiques. Ils doivent aussi verser la dîme d’une fraction de tout l’or gagné, de préférence suivie de dons plus importants. En échange, les adorateurs peuvent invoquer la colère de Zin sur les pécheurs, et obtiennent finalement diverses protections divines. Les fidèles de Zin peuvent se convertir à Elyvilon ou à l’Étincelant tout en conservant une partie de leur piété.
+FR: Zin est un dieu de discipline. Ses fidèles doivent rester purs de corps et d’âme, s’abstenant de magie noire et d’actes chaotiques. Ils doivent aussi verser la dîme d’une fraction de tout l’or gagné, de préférence suivie de dons plus importants. En échange, les adorateurs peuvent invoquer la colère de Zin sur les pécheurs, et obtiennent finalement diverses protections divines. Les fidèles de Zin peuvent se convertir à Elyvilon ou à Shining One tout en conservant une partie de leur piété.
 
 EN: Zoom in
 FR: Zoomer

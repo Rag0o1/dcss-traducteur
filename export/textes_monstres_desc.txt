@@ -113,7 +113,7 @@ EN: A frog of unusual size, with a tiny crown perched incongruously atop his hea
 FR: Une grenouille de taille inhabituelle, coiffée d’une minuscule couronne perchée de façon incongrue sur sa tête.
 
 EN: A mountain hobgoblin, recently come in search of the legendary Orb. Not foolhardy or reckless enough to delve into the depths of the Dungeon alone, Robin has built a small army of minions. Potential competitors will quickly find a stream of screaming goblins flying toward them!
-FR: Un hobgobelin des montagnes, venu récemment à la recherche de le légendaire Orbe. Pas assez téméraire ni imprudent pour s’aventurer seul dans les profondeurs du Donjon, Robin a bâti une petite armée de sbires. Ses concurrents potentiels verront vite un flot de gobelins hurlants voler vers eux !
+FR: Un hobgobelin des montagnes, venu récemment à la recherche de l’Orbe légendaire. Pas assez téméraire ni imprudent pour s’aventurer seul dans les profondeurs du Donjon, Robin a bâti une petite armée de sbires. Ses concurrents potentiels verront vite un flot de gobelins hurlants voler vers eux !
 
 EN: A strikingly realistic sapphire statue of a famous earth mage who disappeared after a catastrophic mishap with a magical talisman.
 FR: Une statue de saphir d’un réalisme saisissant, représentant une célèbre magicienne de la terre disparue après un incident catastrophique avec un talisman magique.
@@ -446,13 +446,13 @@ EN: A floating shard of crystaline jade which resonates with your fire magic.
 FR: Un éclat flottant de jade cristallin qui résonne avec votre magie du feu.
 
 EN: A giant with obsidian skin and a wild mane of glowing red hair, holding aloft a fiery sword. Fire giants believe that they are destined to unite and burn the entire world to cinders.
-FR: Un géant à la peau d’obsidienne et à la crinière sauvage de cheveux rouges luisants, brandissant une épée de feu. Les géants du feu croient qu’ils sont destinés à unir et à réduire le monde entier en cendres.
+FR: Un géant à la peau d’obsidienne et à la crinière sauvage de cheveux rouges luisants, brandissant une épée de feu. Les géants du feu croient qu’ils sont destinés à s’unir pour réduire le monde entier en cendres.
 
 EN: A swirling cloud of flame. After striking a foe, it disintegrates.
 FR: Un nuage tourbillonnant de flammes. Après avoir frappé un ennemi, il se désintègre.
 
 EN: A beneficent remnant of the countless mortal knights who serve the Shining One. Their hosts' role in the divine hierarchy is to guide and direct their legions in righteous moral warfare, though they may also call upon those mortals to defend themselves.
-FR: Un reste bienveillant des innombrables chevaliers mortels qui servent le Shining One. Le rôle de leurs hôtes dans la hiérarchie divine est de guider et diriger leurs légions dans une guerre morale juste, bien qu’ils puissent aussi appeler ces mortels à se défendre.
+FR: Un reste bienveillant des innombrables chevaliers mortels qui servent Shining One. Le rôle de leurs hôtes dans la hiérarchie divine est de guider et diriger leurs légions dans une guerre morale juste, bien qu’ils puissent aussi appeler ces mortels à se défendre.
 
 EN: A lizard with a giant and colourful fringe folded around its neck. It flares its impressive frill at its victims while hissing angrily.
 FR: Un lézard doté d’une immense collerette colorée repliée autour du cou. Il déploie son impressionnante collerette devant ses victimes en sifflant avec colère.
@@ -530,7 +530,7 @@ EN: A humanoid construct of insubstantial memory, floating through the air. Thou
 FR: Une construction humanoïde de souvenir immatériel, flottant dans les airs. Bien que sa forme ait peut-être un peu changé et qu’elle ait peu de traits discernables, elle semble pourtant ressembler à un guerrier d’un passé lointain, prêt avec des sorts affaiblissants et un redoutable travail de lame.
 
 EN: A large creature with the hindquarters of a horse and the wings, head and talons of a great eagle. As popular heraldric creatures, some fortresses may keep them as symbols and defenders alike, where they in turn launch intruders into the waiting blades of their masters.
-FR: Une grande créature avec l’arrière-train d’un cheval et les ailes, la tête et les serres d’un grand aigle. Créatures héraldiques populaires, certaines forteresses les gardent comme symboles et défenseurs à la fois, où elles lancent les intrus dans les lames de leurs maîtres qui les attendent.
+FR: Une grande créature avec l’arrière-train d’un cheval et les ailes, la tête et les serres d’un grand aigle. Créatures héraldiques populaires, certaines forteresses les gardent comme symboles et défenseurs à la fois ; elles y jettent alors les intrus dans les lames de leurs maîtres qui les attendent.
 
 EN: An elegant siege weapon, magically sculpted from crystalline ice. As ephemeral as a summer snowstorm, every salvo it fires consumes a portion of itself until nothing is left behind but water.
 FR: Une élégante arme de siège, sculptée par magie dans de la glace cristalline. Aussi éphémère qu’une tempête de neige estivale, chaque salve qu’elle tire consomme une partie d’elle-même jusqu’à ce qu’il ne reste plus que de l’eau.
@@ -851,7 +851,7 @@ EN: A stubborn and fiercely territorial lizard with the strength of a mountain. 
 FR: Un lézard têtu et farouchement territorial à la force d’une montagne. Ses pas tonitruants annoncent de violents tremblements.
 
 EN: A lizard egg the size of a small boulder and nearly as hard. Perhaps as a defence mechanism, they hatch rapidly in the presence of predators and even a newborn can give all but the most ambitious of monsters a reason to consider an easier meal.
-FR: Un œuf de lézard de la taille d’un petit rocher et presque aussi dur. Peut-être comme mécanisme de défense, ils éclosent rapidement en présence de prédateurs et même un nouveau-né peut donner à tous les monstres sauf les plus ambitieux une raison de choisir un repas plus facile.
+FR: Un œuf de lézard de la taille d’un petit rocher et presque aussi dur. Peut-être par mécanisme de défense, ces œufs éclosent rapidement en présence de prédateurs et même un nouveau-né peut donner à tous les monstres sauf les plus ambitieux une raison de choisir un repas plus facile.
 
 EN: A six-winged servant of the good gods, of the highest rank of the angelic hosts. Its eyes burn with divine fire.
 FR: Un serviteur à six ailes des bons dieux, du plus haut rang des armées angéliques. Ses yeux brûlent d’un feu divin.

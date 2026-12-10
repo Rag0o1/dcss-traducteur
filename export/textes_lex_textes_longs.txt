@@ -440,10 +440,10 @@ EN: The Orcish Mines are home to the orcs that have settled in the Dungeon, thei
 FR: Les Orcish Mines abritent les orcs installés dans le Donjon, leurs alliés humanoïdes et des tas d’or fraîchement extrait. Des marchands entreprenants qui vendent à tous les clients ont installé des comptoirs parmi les orcs et leurs frères pour tirer profit de cet or.
 
 EN: The Shining One forgives followers for abandonment; however, those who later take up the worship of an evil god will be punished. (Kikubaaqudgha, Yredelemnul, Makhleb, Lugonu and Beogh are evil gods.)
-FR: L’Étincelant pardonne à ses disciples de l’avoir abandonné ; cependant, ceux qui vénèrent ensuite un dieu maléfique seront punis. (Kikubaaqudgha, Yredelemnul, Makhleb, Lugonu et Beogh sont des dieux maléfiques.)
+FR: Shining One pardonne à ses disciples de l’avoir abandonné ; cependant, ceux qui vénèrent ensuite un dieu maléfique seront punis. (Kikubaaqudgha, Yredelemnul, Makhleb, Lugonu et Beogh sont des dieux maléfiques.)
 
 EN: The Shining One's wrath is straightforward and unmistakable. Its victims find themselves smitten with holy fire and beset with holy warriors. Sinners will be silenced, and the Shining One will also shout to alert the victim's foes.
-FR: La colère de L’Étincelant est directe et sans équivoque. Ses victimes se retrouvent frappées par le feu sacré et assaillies de guerriers saints. Les pécheurs seront réduits au silence, et L’Étincelant criera aussi pour alerter les ennemis de la victime.
+FR: La colère de Shining One est directe et sans équivoque. Ses victimes se retrouvent frappées par le feu sacré et assaillies de guerriers saints. Les pécheurs seront réduits au silence, et Shining One criera aussi pour alerter les ennemis de la victime.
 
 EN: The Slime Pits are the amorphous realm of acids, jellies and slimes. Even the walls drip with painful acid. Any trace of intelligent beings has long been dissolved. Still, there are rumours of great treasures deep down, hidden safely away in secret chambers without any entrance.
 FR: Les Slime Pits sont le royaume amorphe des acides, des gelées et des vases. Même les murs dégoulinent d’acide douloureux. Toute trace d’êtres intelligents a depuis longtemps été dissoute. On murmure pourtant qu’au fond reposent de grands trésors, cachés en sécurité dans des chambres secrètes sans aucune entrée.

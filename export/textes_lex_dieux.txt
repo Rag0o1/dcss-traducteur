@@ -155,34 +155,34 @@ EN: Sif Muna's powers are based on Spellcasting instead of Invocations skill.
 FR: Les pouvoirs de Sif Muna reposent sur la Magie plutôt que sur la compétence Invocations.
 
 EN: The Shining One forbids you from using evil magic or items.
-FR: L’Étincelant vous interdit d’utiliser de la magie ou des objets maléfiques.
+FR: Shining One vous interdit d’utiliser de la magie ou des objets maléfiques.
 
 EN: The Shining One is neutral towards you.
-FR: L’Étincelant est neutre envers vous.
+FR: Shining One est neutre envers vous.
 
 EN: The Shining One likes it when you kill the undead, you kill demons, you kill evil beings and you encounter other hostile creatures.
-FR: L’Étincelant apprécie que vous tuiez des morts-vivants, des démons, des êtres maléfiques et que vous affrontiez d’autres créatures hostiles.
+FR: Shining One apprécie que vous tuiez des morts-vivants, des démons, des êtres maléfiques et que vous affrontiez d’autres créatures hostiles.
 
 EN: The Shining One occasionally guards your life.
-FR: L’Étincelant protège parfois votre vie.
+FR: Shining One protège parfois votre vie.
 
 EN: The Shining One partially shields you from negative energy.
-FR: L’Étincelant vous protège partiellement de l’énergie négative.
+FR: Shining One vous protège partiellement de l’énergie négative.
 
 EN: The Shining One prevents you from stabbing unaware foes.
-FR: L’Étincelant vous interdit les attaques furtives contre les ennemis qui ne se méfient pas.
+FR: Shining One vous interdit les attaques furtives contre les ennemis qui ne se méfient pas.
 
 EN: The Shining One sometimes blesses your followers when you slay foes.
-FR: L’Étincelant bénit parfois vos disciples quand vous terrassez des ennemis.
+FR: Shining One bénit parfois vos disciples quand vous terrassez des ennemis.
 
 EN: The Shining One strongly dislikes it when you attack non-hostile holy beings, you attack neutral beings, you attack allies or you kill non-hostile holy beings.
-FR: L’Étincelant désapprouve fortement que vous attaquiez des êtres sacrés non hostiles, que vous attaquiez des êtres neutres, que vous attaquiez des alliés ou que vous tuiez des êtres sacrés non hostiles.
+FR: Shining One désapprouve fortement que vous attaquiez des êtres sacrés non hostiles, que vous attaquiez des êtres neutres, que vous attaquiez des alliés ou que vous tuiez des êtres sacrés non hostiles.
 
 EN: The Shining One will bless your weapon with holy wrath... once.
-FR: L’Étincelant bénira votre arme du courroux sacré… une seule fois.
+FR: Shining One bénira votre arme du courroux sacré… une seule fois.
 
 EN: The Shining One's wrath lasts for a relatively short duration.
-FR: La colère de l’Étincelant dure relativement peu de temps.
+FR: La colère de Shining One dure relativement peu de temps.
 
 EN: Trog forbids the training of this skill.
 FR: Trog interdit l’entraînement de cette compétence.
@@ -284,7 +284,7 @@ EN: You can call upon nature's wrath in a wide area around you.
 FR: Vous pouvez déchaîner la colère de la nature sur une vaste zone autour de vous.
 
 EN: You can call upon the Shining One for a divine shield.
-FR: Vous pouvez invoquer l’Étincelant pour un bouclier divin.
+FR: Vous pouvez invoquer Shining One pour un bouclier divin.
 
 EN: You can channel blasts of cleansing flame.
 FR: Vous pouvez canaliser des déflagrations de flammes purificatrices.

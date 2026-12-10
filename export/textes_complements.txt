@@ -41,7 +41,7 @@ EN: Preaches to nearby monsters about Zin's laws for a short duration. After fin
 FR: Prêche aux monstres proches les lois de Zin pendant une courte durée. Après une récitation, il est impossible de la répéter pendant un court moment. La récitation a des effets différents selon la cible : les créatures chaotiques et impures subiront des effets puissants et dévastateurs, les morts-vivants et les démons subiront des réprimandes plus faibles, et la confusion sera semée parmi toute autre créature intelligente, les hérétiques et les prêtres de dieux autres que Zin étant punis bien plus durement. L’efficacité de la récitation augmente avec la compétence Invocations et la piété.
 
 EN: Manifests a blindingly bright shield in front of the user. Held aloft by the Shining One's power, it will unerringly block the next several attacks which could be blocked by a mundane shield. Ranged attacks will be reflected and melee attackers have a chance of being briefly blinded by the resulting flash of light. This shield will block only a limited number of attacks before vanishing, with Invocations skill increasing how many.
-FR: Fait apparaître un bouclier d’une luminosité aveuglante devant l’utilisateur. Soutenu par la puissance de l’Étincelant, il bloquera infailliblement les prochaines attaques qu’un bouclier ordinaire aurait pu bloquer. Les attaques à distance seront réfléchies et les attaquants au corps à corps ont une chance d’être brièvement aveuglés par l’éclair de lumière. Ce bouclier ne bloque qu’un nombre limité d’attaques avant de disparaître, la compétence Invocations augmentant ce nombre.
+FR: Fait apparaître un bouclier d’une luminosité aveuglante devant l’utilisateur. Soutenu par la puissance de Shining One, il bloquera infailliblement les prochaines attaques qu’un bouclier ordinaire aurait pu bloquer. Les attaques à distance seront réfléchies et les attaquants au corps à corps ont une chance d’être brièvement aveuglés par l’éclair de lumière. Ce bouclier ne bloque qu’un nombre limité d’attaques avant de disparaître, la compétence Invocations augmentant ce nombre.
 
 EN: Recalls your undead followers from anywhere in the dungeon to your immediate surroundings.
 FR: Rappelle vos suivants morts-vivants, où qu’ils se trouvent dans le donjon, dans votre voisinage immédiat.
@@ -1301,7 +1301,7 @@ EN: A weapon that chops foes down as steadily and methodically as a forester cut
 FR: Une arme qui abat les ennemis aussi régulièrement et méthodiquement qu’un forestier coupant du bois. Le rythme immuable de son travail s’est imposé à elle avec la force d’une loi naturelle, et aucune force ni compétence ne peut la faire frapper plus vite ou plus lentement.
 
 EN: Taken from a paladin of the Shining One by the common cutpurse who murdered her, Throatcutter was used for a long series of increasingly sordid deeds thereafter. Blood, murder and betrayal stain its history and blade both, and little trace now remains of the blade which once stood between danger and the innocent.
-FR: Prise à une paladine de l’Étincelant par le vulgaire coupe-bourse qui l’a assassinée, Throatcutter servit ensuite à une longue série d’actes de plus en plus sordides. Le sang, le meurtre et la trahison tachent son histoire comme sa lame, et il ne reste que peu de traces de la lame qui se dressait autrefois entre le danger et l’innocent.
+FR: Prise à une paladine de Shining One par le vulgaire coupe-bourse qui l’a assassinée, Throatcutter servit ensuite à une longue série d’actes de plus en plus sordides. Le sang, le meurtre et la trahison tachent son histoire comme sa lame, et il ne reste que peu de traces de la lame qui se dressait autrefois entre le danger et l’innocent.
 
 EN: A sacred relic of the Monks of St. Lee, followers of the renunciate archmage. Just as St. Lee sought to atone for the destruction his spells wrought by protecting others, so his staff protects its wielder.
 FR: Une relique sacrée des Moines de saint Lee, disciples de l’archimage renonçant. Tout comme saint Lee cherchait à expier la destruction causée par ses sorts en protégeant les autres, son bâton protège son porteur.
@@ -1586,10 +1586,10 @@ EN: a faded altar of an unknown god
 FR: un autel délavé d’un dieu inconnu
 
 EN: A glowing golden altar of the Shining One
-FR: Un autel doré rayonnant de l’Étincelant
+FR: Un autel doré rayonnant de Shining One
 
 EN: a glowing golden altar of the Shining One
-FR: un autel doré rayonnant de l’Étincelant
+FR: un autel doré rayonnant de Shining One
 
 EN: A broken altar of Ashenzari
 FR: Un autel brisé d’Ashenzari
