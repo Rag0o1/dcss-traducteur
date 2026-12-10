@@ -11,6 +11,10 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.37.1 — descriptions des capacités
+
+- 89 paragraphes de descriptions de capacités traduits (menu « a », puis « ? ») : capacités divines, de métamorphose, d'espèces, d'Évocations… Les noms de sorts restent en anglais.
+
 ## 0.37 — paragraphes coupés des descriptions
 
 - Moteur : dans les fenêtres de description, le jeu coupe chaque paragraphe en lignes séparées par des sauts de ligne ; le paragraphe est maintenant reconstitué, traduit en entier puis recoupé à 80 colonnes. Les citations déjà traduites (`citations_dp.js`) et les descriptions connues s'affichent enfin en français au lieu de rester en anglais ligne par ligne.

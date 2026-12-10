@@ -17,6 +17,7 @@ for cat, d in tout.items():
         if not isinstance(fr, str):
             continue
         for v in fr.split("¦"):
+            v = re.sub(r"\{\{.*?\}\}", "", v)   # code Lua du jeu ({{ … }}) : pas du texte
             # Cases à trous : un numéro de case français ne dépasse pas le nombre de cases anglaises.
             if cat == "messages_a_trous":
                 n = len(re.findall(r"\{\w+\}", en))
