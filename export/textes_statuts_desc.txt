@@ -146,7 +146,7 @@ EN: This creature has glows with the perfection of their best self. They deal 10
 FR: Cette créature brille de la perfection de son meilleur moi. Elle inflige 100 % de dégâts en plus avec ses attaques de mêlée, a une AC supplémentaire, et lance des sorts avec bien plus de force.
 
 EN: This creature has been roused into great speed by the wrath of Gozag Ym Sagoz. Their haste or berserk state is permanent and will not wear off with time or through deliberate magical intervention.
-FR: Cette créature a été excitée à une grande vitesse par la colère de Gozag Ym Sagoz. Son état de hâte ou de berserk est permanent et ne se dissipera ni avec le temps ni par intervention magique délibérée.
+FR: Cette créature a été poussée à une grande vitesse par la colère de Gozag Ym Sagoz. Son état de hâte ou de berserk est permanent et ne se dissipera ni avec le temps ni par intervention magique délibérée.
 
 EN: This creature is neither hostile nor allied and may attack creatures of all dispositions, should it wander into them.
 FR: Cette créature n’est ni hostile ni alliée et peut attaquer des créatures de toutes dispositions si elle tombe sur elles.

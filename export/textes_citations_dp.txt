@@ -371,7 +371,7 @@ EN: “Behold the Lord High Executioner A personage of noble rank and title — 
 FR: « Contemplez le Lord Grand Exécuteur, personnage de noble rang et de haut titre\n— officier digne et puissant dont les fonctions sont singulièrement vitales !\nInclinez-vous, inclinez-vous devant le Lord Grand Exécuteur ! Inclinez-vous,\ninclinez-vous devant le noble Lord, devant le noble Lord, devant le Lord Grand\nExécuteur ! »\n    -Gilbert et Sullivan, « Behold the Lord High Executioner », _Le Mikado_. 1885
 
 EN: “All the infections that sun sucks up From bogs, fens, flats, on Prosper fall and make him By inch-meal a disease! His spirits hear me And yet I needs must curse.” -William Shakespeare, _The Tempest_, II, 2. 1611.
-FR: « Toutes les infections que le soleil pompe des marais, des fondrières, des\nbas-fonds, qu’elles tombent sur Prospero et le rongent pouce par pouce d’un mal\n! Ses esprits m’entendent, et pourtant il faut que je maudisse. »\n    -William Shakespeare, _La Tempête_, II, 2. 1611.
+FR: « Toutes les infections que le soleil pompe des marais, des fondrières, des\nbas-fonds, qu’elles tombent sur Prospero et fassent de lui, pouce par pouce,\nune maladie ! Ses esprits m’entendent, et pourtant il faut que je maudisse. »\n    -William Shakespeare, _La Tempête_, II, 2. 1611.
 
 EN: “Solamen miseris socios habuisse doloris.” -Christopher Marlowe, _Doctor Faustus_. 1604
 FR: « C’est un soulagement pour les malheureux d’avoir eu des compagnons de peine.\n»\n    -Christopher Marlowe, _Le Docteur Faust_. 1604

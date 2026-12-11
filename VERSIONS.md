@@ -11,6 +11,11 @@ Le numéro est écrit à trois endroits, à garder identiques : `manifest.json` 
 
 Chaque version est décrite ci-dessous, la plus récente en premier.
 
+## 0.37.6 — descriptions corrigées
+
+- Statut d’un monstre accéléré par la colère de Gozag : « poussée à une grande vitesse ».
+- Citation de La Tempête : « qu’elles tombent sur Prospero et fassent de lui, pouce par pouce, une maladie ! ».
+
 ## 0.37.5 — descriptions corrigées
 
 - 13 descriptions corrigées : l’Ordre des Enchaînés, « pour qu’Ignis », vengeance orque (« réduira considérablement le temps »), citation de Milton (« qui de l’enfer remonte »), êtres doués de conscience, coupon (« Offre limitée aux stocks disponibles. »), fouet (« largement utilisée »), potion d’invisibilité (« Lorsque vous êtes invisible »), parchemin d’enchantement d’armure et manuel (« les bardas sont enchantables »), ego impie (« êtres saints »), ego de distorsion (« peut téléporter d’un Blink »).
